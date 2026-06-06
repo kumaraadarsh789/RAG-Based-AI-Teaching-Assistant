@@ -1,0 +1,4072 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 0.0,
+            "end": 2.0,
+            "text": " Let me ask you a question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 2.0,
+            "end": 11.0,
+            "text": " Can you give any answer to a question that you have never seen in your life?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 11.0,
+            "end": 13.0,
+            "text": " You will say it as maximum as possible."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 13.0,
+            "end": 14.0,
+            "text": " Brother, no."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 14.0,
+            "end": 19.0,
+            "text": " When I have not seen that problem, how can I give the answer to it?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 19.0,
+            "end": 23.0,
+            "text": " So today I am going to prove you wrong, my friend."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 23.0,
+            "end": 31.0,
+            "text": " So we are starting our journey series with zero, how our chat GPT works behind the scenes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 31.0,
+            "end": 33.0,
+            "text": " What is the AI agent?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 33.0,
+            "end": 35.0,
+            "text": " How can we build them ourselves?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 35.0,
+            "end": 36.0,
+            "text": " What is the MCV server?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 36.0,
+            "end": 39.0,
+            "text": " I know there are a lot of technical terms coming in front of you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 39.0,
+            "end": 42.0,
+            "text": " But we will start with zero."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 42.0,
+            "end": 48.0,
+            "text": " I will try not to use too much technical terms and when I do, then you make that sense."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 48.0,
+            "end": 53.0,
+            "text": " During this series, I will drop a video every weekend for you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 53.0,
+            "end": 58.0,
+            "text": " And you follow this series and your AI understanding is zero."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 58.0,
+            "end": 64.0,
+            "text": " If you do not even know the coding, if you have done 11-tals, then you can follow this series."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 64.0,
+            "end": 67.0,
+            "text": " You just have to use common sense here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 67.0,
+            "end": 71.0,
+            "text": " And I am going to use the first thought principle during this series."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 71.0,
+            "end": 74.0,
+            "text": " With which your understanding is better."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 74.0,
+            "end": 77.0,
+            "text": " There are many people who do not know what the first thought principle means."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 77.0,
+            "end": 80.0,
+            "text": " So you will understand that too during this series."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 80.0,
+            "end": 82.0,
+            "text": " So let's start this series."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 82.0,
+            "end": 83.0,
+            "text": " Like and comment."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 83.0,
+            "end": 84.0,
+            "text": " It depends on you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 84.0,
+            "end": 87.0,
+            "text": " The more likes and comments you see, the better the series will be."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 87.0,
+            "end": 89.0,
+            "text": " And I will put it in that advanced project."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 89.0,
+            "end": 91.0,
+            "text": " So let's start."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 91.0,
+            "end": 95.0,
+            "text": " Now the first question is what is the meaning of this gen i?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 95.0,
+            "end": 96.0,
+            "text": " I will tell it at the end."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 96.0,
+            "end": 100.0,
+            "text": " First of all, we open the chat GPT and we try to understand."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 100.0,
+            "end": 103.0,
+            "text": " If I ask him a question, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 103.0,
+            "end": 106.0,
+            "text": " How is this question being answered?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " I asked him a question here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 108.0,
+            "end": 111.0,
+            "text": " He said, I am doing well."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 111.0,
+            "end": 112.0,
+            "text": " Thanks for asking."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 112.0,
+            "end": 113.0,
+            "text": " How about you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 113.0,
+            "end": 115.0,
+            "text": " What is on your mind?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 115.0,
+            "end": 117.0,
+            "text": " I asked the chat GPT a question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 117.0,
+            "end": 119.0,
+            "text": " Suppose this is my chat GPT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 119.0,
+            "end": 121.0,
+            "text": " If I meet him, I asked him this question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 121.0,
+            "end": 122.0,
+            "text": " Hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 122.0,
+            "end": 124.0,
+            "text": " Yes, ask him like this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " And he gave me the answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 126.0,
+            "end": 128.0,
+            "text": " He gave me this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 128.0,
+            "end": 129.0,
+            "text": " He gave me this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 129.0,
+            "end": 131.0,
+            "text": " He gave me this little."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 131.0,
+            "end": 135.0,
+            "text": " But how did this answer generate this?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 135.0,
+            "end": 137.0,
+            "text": " I asked the chat GPT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 137.0,
+            "end": 139.0,
+            "text": " We call this chat GPT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 139.0,
+            "end": 143.0,
+            "text": " I asked the question and he gave me this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 143.0,
+            "end": 145.0,
+            "text": " But how did he give this?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 145.0,
+            "end": 147.0,
+            "text": " We never thought about it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 147.0,
+            "end": 150.0,
+            "text": " So we use the first thought principle here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " What can we do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 152.0,
+            "end": 153.0,
+            "text": " How will it be done?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 153.0,
+            "end": 154.0,
+            "text": " What will he do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " Like, hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " So this is our question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 158.0,
+            "end": 159.0,
+            "text": " And what did he do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 159.0,
+            "end": 160.0,
+            "text": " His cross-bonding."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 160.0,
+            "end": 164.0,
+            "text": " This answer, he stored it in memory."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 164.0,
+            "end": 166.0,
+            "text": " He stored it in memory."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 166.0,
+            "end": 169.0,
+            "text": " Whenever this question is asked to me,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 169.0,
+            "end": 171.0,
+            "text": " I will give this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 171.0,
+            "end": 174.0,
+            "text": " Do you think that he must have stored it in the same way?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 174.0,
+            "end": 177.0,
+            "text": " My friend does not store things in the same way."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 177.0,
+            "end": 179.0,
+            "text": " In his database or in memory."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 179.0,
+            "end": 181.0,
+            "text": " If I ask this question, I have to give this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 181.0,
+            "end": 183.0,
+            "text": " He does not work like this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 183.0,
+            "end": 186.0,
+            "text": " Because first of all, we have to catch the user's behavior."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " Because the user can ask any question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 188.0,
+            "end": 193.0,
+            "text": " Look, first of all, our number of questions can be infinite."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 193.0,
+            "end": 198.0,
+            "text": " But it is not possible for us to keep the answer of every question in our database or in the category."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 198.0,
+            "end": 201.0,
+            "text": " If this question is asked to me, I will give this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 201.0,
+            "end": 205.0,
+            "text": " Like if I ask today, how is the weather today?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 205.0,
+            "end": 209.0,
+            "text": " So what will he do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 209.0,
+            "end": 214.0,
+            "text": " Will he do that he will store whatever his cross-bonding answer is?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 214.0,
+            "end": 216.0,
+            "text": " Now look, what is the user?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 216.0,
+            "end": 218.0,
+            "text": " The user can even say wrongly."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 218.0,
+            "end": 222.0,
+            "text": " Hi, how is you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 222.0,
+            "end": 224.0,
+            "text": " You should understand its meaning."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 224.0,
+            "end": 226.0,
+            "text": " Even then, it generates a response."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 226.0,
+            "end": 230.0,
+            "text": " You must have seen that when you write a code and there is an error in your code."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 230.0,
+            "end": 234.0,
+            "text": " You give that code to the chat GPT and the chat GPT says to correct it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 234.0,
+            "end": 236.0,
+            "text": " And the chat GPT corrects you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 236.0,
+            "end": 240.0,
+            "text": " So do you think that the code you have written before,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 240.0,
+            "end": 242.0,
+            "text": " because we can write the code in our own way?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 242.0,
+            "end": 243.0,
+            "text": " Yes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 243.0,
+            "end": 246.0,
+            "text": " Will he have written the code exactly or have seen it?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 246.0,
+            "end": 248.0,
+            "text": " And his cross-bonding will have stored the answer before."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 248.0,
+            "end": 252.0,
+            "text": " If a user comes, he has given this code, I will correct it and make it like this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 252.0,
+            "end": 256.0,
+            "text": " Because you gave the code in a different way, a different variable name,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 256.0,
+            "end": 258.0,
+            "text": " a different function name."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 258.0,
+            "end": 261.0,
+            "text": " Still he understands it and generates a correct output for you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 261.0,
+            "end": 266.0,
+            "text": " So he doesn't work on this model that he has already stored the answer of every question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 266.0,
+            "end": 268.0,
+            "text": " He doesn't follow it at all."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 269.0,
+            "end": 273.0,
+            "text": " This is what we thought about the principle that we thought that maybe he would do things like this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 273.0,
+            "end": 276.0,
+            "text": " And then we have disproved it that he will not do it like this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 276.0,
+            "end": 279.0,
+            "text": " Because he will never be able to answer the new question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 279.0,
+            "end": 282.0,
+            "text": " We ask new questions in our life from chat GPT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 282.0,
+            "end": 284.0,
+            "text": " We can ask him in Hindi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 284.0,
+            "end": 286.0,
+            "text": " We can ask him in Spanish."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 286.0,
+            "end": 291.0,
+            "text": " So it is not possible for me to keep the answer of the question here in store."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 291.0,
+            "end": 292.0,
+            "text": " This question is this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 292.0,
+            "end": 293.0,
+            "text": " This question is this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 293.0,
+            "end": 294.0,
+            "text": " This is not possible."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 294.0,
+            "end": 296.0,
+            "text": " One is that my database will increase its memory."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 296.0,
+            "end": 300.0,
+            "text": " And my chat GPT model will not give an efficient answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 300.0,
+            "end": 304.0,
+            "text": " You must have seen that he can give a different answer of the same question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 304.0,
+            "end": 305.0,
+            "text": " You haven't seen it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 305.0,
+            "end": 307.0,
+            "text": " So how does he work?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 307.0,
+            "end": 315.0,
+            "text": " So here we, as we give the answer of a question, we tried to create chat GPT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 315.0,
+            "end": 326.0,
+            "text": " Means brother, if you want to study AI, we first have to pay attention that this is the work of this model."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 326.0,
+            "end": 329.0,
+            "text": " Now I asked you a question in the beginning."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 329.0,
+            "end": 334.0,
+            "text": " Can you give an answer of a question that you have not heard about till date?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 334.0,
+            "end": 336.0,
+            "text": " You said no."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 336.0,
+            "end": 337.0,
+            "text": " I can't give it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 337.0,
+            "end": 340.0,
+            "text": " Come on, I will prove it wrong."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 340.0,
+            "end": 343.0,
+            "text": " You haven't seen this question till date."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 343.0,
+            "end": 346.0,
+            "text": " This is my first number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " This is my second number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " This is my third number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " And this is my fourth number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 352.0,
+            "end": 354.0,
+            "text": " Have you ever seen this exact question?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " 10,000, 11,000, 12,000, 13,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 356.0,
+            "end": 358.0,
+            "text": " What will be the next number?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 358.0,
+            "end": 360.0,
+            "text": " The next number will be 14,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 360.0,
+            "end": 364.0,
+            "text": " Have you ever seen this exact question?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " You haven't seen it in your life."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " But how did you give this answer?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " Ask the question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 370.0,
+            "end": 371.0,
+            "text": " Brother, there is a reasoning here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 371.0,
+            "end": 376.0,
+            "text": " Here I have used my analytical mind that I have only seen the pattern in between."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 376.0,
+            "end": 381.0,
+            "text": " So if I get a pattern once that there is a difference of 1000 in between, then I can also tell the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 381.0,
+            "end": 384.0,
+            "text": " That what is going to be our next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 384.0,
+            "end": 387.0,
+            "text": " Even if I haven't seen a question, I can tell you this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 387.0,
+            "end": 390.0,
+            "text": " 10,000, 12,000, 13,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 390.0,
+            "end": 391.0,
+            "text": " What will be the next number?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 391.0,
+            "end": 393.0,
+            "text": " Have you ever seen this exact pattern before?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 393.0,
+            "end": 395.0,
+            "text": " Have you ever seen this exact question before?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 395.0,
+            "end": 396.0,
+            "text": " No."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 396.0,
+            "end": 399.0,
+            "text": " But still you can generate the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 399.0,
+            "end": 401.0,
+            "text": " You said that the next number is 10,40,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 401.0,
+            "end": 403.0,
+            "text": " You can say that."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 403.0,
+            "end": 408.0,
+            "text": " So we have used this principle to make our chat gpd."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 408.0,
+            "end": 410.0,
+            "text": " Now how did we do that?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 410.0,
+            "end": 411.0,
+            "text": " This is also a question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 411.0,
+            "end": 412.0,
+            "text": " Brother, I understood this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 412.0,
+            "end": 413.0,
+            "text": " Here I have used reasoning."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 413.0,
+            "end": 418.0,
+            "text": " Even if I haven't seen an exact question, but while using my reasoning that I have seen the pattern in between."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " Because I have solved the problem of this pattern type."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 420.0,
+            "end": 422.0,
+            "text": " So I gave it an answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 422.0,
+            "end": 426.0,
+            "text": " So look, the model of our chat gpd."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 426.0,
+            "end": 429.0,
+            "text": " If I call it chat gpd."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 432.0,
+            "end": 438.0,
+            "text": " So if I have trained it on something, it can give me any answer behind it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 438.0,
+            "end": 441.0,
+            "text": " Suppose I have trained it on the stock market."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 441.0,
+            "end": 448.0,
+            "text": " So if you ask any question related to the stock market, it can give the answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 448.0,
+            "end": 450.0,
+            "text": " Because it is being trained on it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 450.0,
+            "end": 451.0,
+            "text": " Like we are."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 451.0,
+            "end": 452.0,
+            "text": " I am a human being."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 452.0,
+            "end": 455.0,
+            "text": " If I have read 500 books related to the stock market."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 455.0,
+            "end": 458.0,
+            "text": " Now I am asking you any question related to the stock market."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 458.0,
+            "end": 459.0,
+            "text": " You can give the answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 459.0,
+            "end": 460.0,
+            "text": " You can give it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 460.0,
+            "end": 461.0,
+            "text": " You can make it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 461.0,
+            "end": 462.0,
+            "text": " The answer is the same."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 462.0,
+            "end": 466.0,
+            "text": " We train our model."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 466.0,
+            "end": 468.0,
+            "text": " You can train it on this data."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 468.0,
+            "end": 474.0,
+            "text": " And once it is trained, if I ask any question related to you, it can give the answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 474.0,
+            "end": 476.0,
+            "text": " Now how is it working?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 476.0,
+            "end": 477.0,
+            "text": " We try to understand it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 477.0,
+            "end": 479.0,
+            "text": " Like I asked the question here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 479.0,
+            "end": 480.0,
+            "text": " It is called."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 480.0,
+            "end": 481.0,
+            "text": " Hi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 481.0,
+            "end": 484.0,
+            "text": " How are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 484.0,
+            "end": 485.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 485.0,
+            "end": 487.0,
+            "text": " So it will say that I am fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 487.0,
+            "end": 489.0,
+            "text": " So how does this answer generate?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 489.0,
+            "end": 491.0,
+            "text": " We try to understand it once."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 491.0,
+            "end": 493.0,
+            "text": " How does this answer generate?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 493.0,
+            "end": 495.0,
+            "text": " So you gave the answer in the input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 495.0,
+            "end": 496.0,
+            "text": " Hi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 496.0,
+            "end": 497.0,
+            "text": " How are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 497.0,
+            "end": 498.0,
+            "text": " Yes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 498.0,
+            "end": 499.0,
+            "text": " So it catches the whole question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 499.0,
+            "end": 502.0,
+            "text": " And you gave the input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 502.0,
+            "end": 503.0,
+            "text": " What is the charge video?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 503.0,
+            "end": 504.0,
+            "text": " Some piece of code."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 504.0,
+            "end": 507.0,
+            "text": " Like our code says that I have to get 3 card factorial."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 507.0,
+            "end": 508.0,
+            "text": " So I can write code."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 508.0,
+            "end": 509.0,
+            "text": " It is the same."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 509.0,
+            "end": 510.0,
+            "text": " You gave the input from here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " It will generate its output from here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 512.0,
+            "end": 514.0,
+            "text": " So let's reduce it a little so that we can see."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 514.0,
+            "end": 515.0,
+            "text": " So how will it generate its output?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 515.0,
+            "end": 517.0,
+            "text": " Suppose it generates the answer of Hi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 517.0,
+            "end": 518.0,
+            "text": " I am fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 518.0,
+            "end": 519.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 519.0,
+            "end": 520.0,
+            "text": " So how does it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 520.0,
+            "end": 521.0,
+            "text": " So you sent it to Hi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 521.0,
+            "end": 523.0,
+            "text": " So it will catch the whole answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 523.0,
+            "end": 526.0,
+            "text": " And in it, it will try to predict the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 526.0,
+            "end": 527.0,
+            "text": " Who?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 527.0,
+            "end": 528.0,
+            "text": " Next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 528.0,
+            "end": 529.0,
+            "text": " So what is the next word?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 529.0,
+            "end": 530.0,
+            "text": " I."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 530.0,
+            "end": 531.0,
+            "text": " So it predicts the I."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 531.0,
+            "end": 532.0,
+            "text": " So what does it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 532.0,
+            "end": 533.0,
+            "text": " It will catch the whole answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 533.0,
+            "end": 535.0,
+            "text": " Again it will put it in the input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 535.0,
+            "end": 537.0,
+            "text": " And again it predicts the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 537.0,
+            "end": 538.0,
+            "text": " Next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 538.0,
+            "end": 540.0,
+            "text": " It predicts the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 540.0,
+            "end": 541.0,
+            "text": " I am."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 541.0,
+            "end": 543.0,
+            "text": " Next is M."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 543.0,
+            "end": 546.0,
+            "text": " Again it will catch the whole question."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 546.0,
+            "end": 549.0,
+            "text": " And it will give it in the input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 549.0,
+            "end": 552.0,
+            "text": " And again it will try to generate the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 552.0,
+            "end": 553.0,
+            "text": " What will be the next word?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 553.0,
+            "end": 554.0,
+            "text": " I am fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 554.0,
+            "end": 557.0,
+            "text": " And as soon as it generates it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 557.0,
+            "end": 559.0,
+            "text": " Yes, I am going to give this answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 559.0,
+            "end": 561.0,
+            "text": " So it will take out the I am fine one from here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 561.0,
+            "end": 563.0,
+            "text": " And it will give the user the output."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 563.0,
+            "end": 564.0,
+            "text": " That I am fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 564.0,
+            "end": 567.0,
+            "text": " You asked the question, how did it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 567.0,
+            "end": 568.0,
+            "text": " It takes the whole input to the high-over-U."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 568.0,
+            "end": 569.0,
+            "text": " And it does it simply."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 569.0,
+            "end": 571.0,
+            "text": " It will generate the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 571.0,
+            "end": 573.0,
+            "text": " It will catch the string again."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 573.0,
+            "end": 575.0,
+            "text": " And it will try to generate the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 575.0,
+            "end": 576.0,
+            "text": " Like M."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " Again it will give the whole string in the input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 578.0,
+            "end": 580.0,
+            "text": " And it will try to generate the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 580.0,
+            "end": 581.0,
+            "text": " Which is fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 581.0,
+            "end": 583.0,
+            "text": " Once it generates everything,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 583.0,
+            "end": 586.0,
+            "text": " It will reply you in the final result."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 586.0,
+            "end": 587.0,
+            "text": " So what does it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 587.0,
+            "end": 590.0,
+            "text": " It is simply predicting the next word."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 590.0,
+            "end": 591.0,
+            "text": " It is not doing anything else."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 591.0,
+            "end": 593.0,
+            "text": " What is your next word going to be?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 593.0,
+            "end": 596.0,
+            "text": " It is just doing it like we were looking at the pattern here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 596.0,
+            "end": 599.0,
+            "text": " If I tell you what is the next 5 numbers going to be."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 599.0,
+            "end": 600.0,
+            "text": " So what will it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 600.0,
+            "end": 602.0,
+            "text": " 10, 11, 12, 13, 14, 15."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 602.0,
+            "end": 603.0,
+            "text": " So you know what will be the next number?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 603.0,
+            "end": 604.0,
+            "text": " 16,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 604.0,
+            "end": 605.0,
+            "text": " What will be the next number?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 605.0,
+            "end": 606.0,
+            "text": " 17,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 606.0,
+            "end": 609.0,
+            "text": " So at one time you are predicting the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 609.0,
+            "end": 610.0,
+            "text": " So it is doing the same here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 610.0,
+            "end": 615.0,
+            "text": " It is trying to predict the next word simply."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 615.0,
+            "end": 616.0,
+            "text": " It is making sense here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 616.0,
+            "end": 617.0,
+            "text": " Yes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 617.0,
+            "end": 619.0,
+            "text": " Now you will think how it is doing it?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 619.0,
+            "end": 621.0,
+            "text": " How is it able to predict the next word?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 621.0,
+            "end": 624.0,
+            "text": " So here we use tokenization."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " Whose tokenization?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " Like I say here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 628.0,
+            "end": 629.0,
+            "text": " Hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 629.0,
+            "end": 630.0,
+            "text": " What is tokenization?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 630.0,
+            "end": 633.0,
+            "text": " Many children say that this is a technical term."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 633.0,
+            "end": 635.0,
+            "text": " What does tokenization mean?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 635.0,
+            "end": 638.0,
+            "text": " My friends, nothing."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 638.0,
+            "end": 643.0,
+            "text": " We all know that our computer always understands the number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 643.0,
+            "end": 646.0,
+            "text": " It does not understand the meaning of this word at all."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 646.0,
+            "end": 647.0,
+            "text": " What does hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 647.0,
+            "end": 648.0,
+            "text": " It does not know anything."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 648.0,
+            "end": 649.0,
+            "text": " So what does it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " It starts making a token."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " Like it made a token of hi."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 653.0,
+            "end": 656.0,
+            "text": " Then what did it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 656.0,
+            "end": 658.0,
+            "text": " It made a token of how."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 658.0,
+            "end": 659.0,
+            "text": " Why is it a token?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 659.0,
+            "end": 660.0,
+            "text": " I will explain it to you now."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 660.0,
+            "end": 661.0,
+            "text": " You do not have to worry."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 661.0,
+            "end": 662.0,
+            "text": " So you know it made a token of it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 662.0,
+            "end": 664.0,
+            "text": " Then it caught the next person."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 664.0,
+            "end": 669.0,
+            "text": " It made a token of this R-cabbage and this U-cabbage made a token."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 669.0,
+            "end": 671.0,
+            "text": " Now how is this token made?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 671.0,
+            "end": 672.0,
+            "text": " What base is it making?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 672.0,
+            "end": 674.0,
+            "text": " Look, this is a tokenization process."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 674.0,
+            "end": 676.0,
+            "text": " This is different from the Chaiji Puri, Deep Sikh."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 676.0,
+            "end": 678.0,
+            "text": " Every model has a tokenization process."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 678.0,
+            "end": 682.0,
+            "text": " So here we can go to the tokenization app and find out."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 682.0,
+            "end": 684.0,
+            "text": " Like this tokenizer-versal.app."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 684.0,
+            "end": 686.0,
+            "text": " You can come and see it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 686.0,
+            "end": 688.0,
+            "text": " Like I ask someone here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 688.0,
+            "end": 691.0,
+            "text": " Hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 691.0,
+            "end": 693.0,
+            "text": " So you can see that its cross-ponding."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 693.0,
+            "end": 695.0,
+            "text": " It generated this token."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 695.0,
+            "end": 697.0,
+            "text": " For what? For GPT-4."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 697.0,
+            "end": 699.0,
+            "text": " For every model, it is giving here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 699.0,
+            "end": 701.0,
+            "text": " How does it create the token?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 701.0,
+            "end": 702.0,
+            "text": " So the meaning of token is nothing."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " Like it is hi, it made a token of it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 704.0,
+            "end": 705.0,
+            "text": " It made a token of how."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 705.0,
+            "end": 706.0,
+            "text": " It made a token of R."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 706.0,
+            "end": 707.0,
+            "text": " It made a token of U."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 707.0,
+            "end": 709.0,
+            "text": " It made a token of every K-cross-ponding."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 709.0,
+            "end": 711.0,
+            "text": " Now what is this number?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 711.0,
+            "end": 712.0,
+            "text": " I do not understand this number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 712.0,
+            "end": 714.0,
+            "text": " So what does it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 716.0,
+            "end": 718.0,
+            "text": " When it made a token of it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 718.0,
+            "end": 719.0,
+            "text": " In the tokenization process."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 719.0,
+            "end": 721.0,
+            "text": " How are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 721.0,
+            "end": 723.0,
+            "text": " I said this model can depend on it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 723.0,
+            "end": 724.0,
+            "text": " Anyone can do this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 724.0,
+            "end": 726.0,
+            "text": " Just make a token of HI."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 726.0,
+            "end": 729.0,
+            "text": " So we will make a token of HI."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 729.0,
+            "end": 733.0,
+            "text": " How, R, U."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 733.0,
+            "end": 735.0,
+            "text": " What is the benefit of making a token?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 735.0,
+            "end": 739.0,
+            "text": " That it will generate this high-cross-ponding."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 739.0,
+            "end": 741.0,
+            "text": " Which is pre-built by us."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 741.0,
+            "end": 744.0,
+            "text": " That high-cross-ponding will be our token number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 744.0,
+            "end": 747.0,
+            "text": " So suppose here it has stored."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 747.0,
+            "end": 751.0,
+            "text": " The high-cross-ponding number is our 36."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 751.0,
+            "end": 757.0,
+            "text": " The number of how-cross-ponding is our 29."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 757.0,
+            "end": 764.0,
+            "text": " The number of our R-cross-ponding is our 1231."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 764.0,
+            "end": 774.0,
+            "text": " And the number of our U-cross-ponding is our 320."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 774.0,
+            "end": 775.0,
+            "text": " I have taken the random number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 775.0,
+            "end": 777.0,
+            "text": " And this is our model."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 777.0,
+            "end": 786.0,
+            "text": " The difference between the details of the high-cross-ponding and the number of the U-cross-ponding."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 786.0,
+            "end": 787.0,
+            "text": " Now what will it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 787.0,
+            "end": 789.0,
+            "text": " It will be easy for it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 789.0,
+            "end": 798.0,
+            "text": " Because it knows that it will give us our 36, 29, 1231 and 320."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 798.0,
+            "end": 800.0,
+            "text": " Now you will understand why it made a tokenization."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 800.0,
+            "end": 801.0,
+            "text": " Now what will it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 801.0,
+            "end": 804.0,
+            "text": " It will give the number of our ChageBT model."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " This number goes to ChageBT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 806.0,
+            "end": 809.0,
+            "text": " Now what is the work of ChageBT?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 809.0,
+            "end": 812.0,
+            "text": " It tries to find patterns on these numbers."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " This number, this number, this number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 814.0,
+            "end": 819.0,
+            "text": " So it finds patterns on their customers and generates a next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 819.0,
+            "end": 821.0,
+            "text": " Yes, I have friends."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 821.0,
+            "end": 822.0,
+            "text": " What will it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 822.0,
+            "end": 823.0,
+            "text": " It will find patterns on them."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 823.0,
+            "end": 824.0,
+            "text": " ChageBT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 824.0,
+            "end": 825.0,
+            "text": " And it is trained on it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 825.0,
+            "end": 827.0,
+            "text": " Don't understand how ChageBT finds the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 827.0,
+            "end": 828.0,
+            "text": " Like we are human."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 828.0,
+            "end": 829.0,
+            "text": " We did some analysis."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 829.0,
+            "end": 831.0,
+            "text": " Like 10,000, 11,000, 12,000, 13,000, 14,000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 831.0,
+            "end": 832.0,
+            "text": " So we saw the difference of 1000."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 832.0,
+            "end": 834.0,
+            "text": " So we had predicted the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 834.0,
+            "end": 837.0,
+            "text": " So this model is trained on it that it will be able to predict the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 837.0,
+            "end": 839.0,
+            "text": " That it will see this number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 839.0,
+            "end": 840.0,
+            "text": " So now it will predict the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 840.0,
+            "end": 844.0,
+            "text": " So assume that it has predicted the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 844.0,
+            "end": 845.0,
+            "text": " I will copy it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " That was 230."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 852.0,
+            "end": 853.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 853.0,
+            "end": 856.0,
+            "text": " So you can understand the meaning of 230."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 856.0,
+            "end": 857.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 857.0,
+            "end": 858.0,
+            "text": " Again, what did it do?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 858.0,
+            "end": 860.0,
+            "text": " Did it give it input again?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 860.0,
+            "end": 861.0,
+            "text": " Yes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 861.0,
+            "end": 862.0,
+            "text": " Now it will say to predict the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 862.0,
+            "end": 864.0,
+            "text": " It is telling ChageBT to predict the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 864.0,
+            "end": 868.0,
+            "text": " So ChageBT will catch it and try to predict the next number for you."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 868.0,
+            "end": 871.0,
+            "text": " So the next number that it predicted, assume that it is this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 871.0,
+            "end": 876.0,
+            "text": " If you see the number, if you see 230, assume that it is 78."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " I mean it is looking for a pattern in between."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 878.0,
+            "end": 880.0,
+            "text": " We are so hard to find such a person."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 880.0,
+            "end": 881.0,
+            "text": " What will be the pattern in between?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 881.0,
+            "end": 882.0,
+            "text": " We can't see it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 882.0,
+            "end": 884.0,
+            "text": " But it can predict ChageBT."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 884.0,
+            "end": 885.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 885.0,
+            "end": 886.0,
+            "text": " Now it saw this."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " Now again, it gave it input."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 888.0,
+            "end": 890.0,
+            "text": " Then it said to try to find the next one."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 890.0,
+            "end": 891.0,
+            "text": " The next one."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 891.0,
+            "end": 893.0,
+            "text": " So it predicted the next number."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 893.0,
+            "end": 894.0,
+            "text": " It assumed that it has predicted it."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 896.0,
+            "end": 897.0,
+            "text": " 12."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 897.0,
+            "end": 898.0,
+            "text": " Okay."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 898.0,
+            "end": 899.0,
+            "text": " Yes."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 899.0,
+            "end": 900.0,
+            "text": " Now it stopped here."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 900.0,
+            "end": 904.0,
+            "text": " So the final answer that you have got, this ChageBT has given you the answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 904.0,
+            "end": 906.0,
+            "text": " Where I know, hi, how are you?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 906.0,
+            "end": 908.0,
+            "text": " We don't know what the meaning of 230 is right now."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 908.0,
+            "end": 909.0,
+            "text": " What is the meaning of 78?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 909.0,
+            "end": 910.0,
+            "text": " What is the meaning of 12?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 911.0,
+            "end": 916.0,
+            "text": " So this is, it will allocate the number of every word in one."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 916.0,
+            "end": 919.0,
+            "text": " Similarly, the number allocated to 230 will be allocated."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 919.0,
+            "end": 923.0,
+            "text": " Suppose the number allocated to 230 is i."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 923.0,
+            "end": 924.0,
+            "text": " What is it?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 924.0,
+            "end": 925.0,
+            "text": " It means i."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 927.0,
+            "end": 930.0,
+            "text": " The number allocated to 78 means m."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " And the meaning of 12 is fine."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 932.0,
+            "end": 933.0,
+            "text": " This is how."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 933.0,
+            "end": 936.0,
+            "text": " And that answer will give you the final answer."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 936.0,
+            "end": 938.0,
+            "text": " So things are working behind the scene in this way."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 939.0,
+            "end": 942.0,
+            "text": " As we have seen, if I say to you, ask a table."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 942.0,
+            "end": 943.0,
+            "text": " Ask a table."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 943.0,
+            "end": 948.0,
+            "text": " in ascetable, we have a number of all characters,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 948.0,
+            "end": 951.0,
+            "text": " every..."
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 951.0,
+            "end": 954.0,
+            "text": " open it"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 954.0,
+            "end": 958.0,
+            "text": " as we have ascetable here, we know that every number of cross-ponding"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 958.0,
+            "end": 962.0,
+            "text": " as we see our character,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 962.0,
+            "end": 966.0,
+            "text": " if I see abcd, where is abcd?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 966.0,
+            "end": 968.0,
+            "text": " here it is,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 968.0,
+            "end": 973.0,
+            "text": " number of cross-ponding is 65, number of bk cross-ponding is 66,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 973.0,
+            "end": 976.0,
+            "text": " number of ck cross-ponding is 67, number of dk cross-ponding is 68"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 976.0,
+            "end": 978.0,
+            "text": " because computer doesn't understand number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 978.0,
+            "end": 983.0,
+            "text": " so the tokenizer has assigned every word to a token,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 983.0,
+            "end": 985.0,
+            "text": " assigned a number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 985.0,
+            "end": 987.0,
+            "text": " and after that, the work of chat gbd has become easy,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 987.0,
+            "end": 989.0,
+            "text": " that he has to see this number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 989.0,
+            "end": 992.0,
+            "text": " and try to find the pattern in between this number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 992.0,
+            "end": 995.0,
+            "text": " and once he got the pattern, he has to predict the next number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 995.0,
+            "end": 997.0,
+            "text": " and he has to predict the next number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 997.0,
+            "end": 999.0,
+            "text": " but this is the way of train,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 999.0,
+            "end": 1001.0,
+            "text": " he can predict the next number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1001.0,
+            "end": 1003.0,
+            "text": " he has given it in input,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1003.0,
+            "end": 1005.0,
+            "text": " and he has given it in input,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1005.0,
+            "end": 1007.0,
+            "text": " and after that, I get the final result,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1007.0,
+            "end": 1010.0,
+            "text": " so he has already stored the meaning of 230,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1010.0,
+            "end": 1012.0,
+            "text": " that 230 means,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1012.0,
+            "end": 1014.0,
+            "text": " and 12 means fine,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1014.0,
+            "end": 1017.0,
+            "text": " so he has generated the result,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1017.0,
+            "end": 1019.0,
+            "text": " so have you cleared this,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1019.0,
+            "end": 1021.0,
+            "text": " how are you doing this work?"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1021.0,
+            "end": 1024.0,
+            "text": " yes, we have got an idea today,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1024.0,
+            "end": 1026.0,
+            "text": " what is the meaning of Jainai,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1026.0,
+            "end": 1028.0,
+            "text": " what is the meaning of Jainai,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1028.0,
+            "end": 1030.0,
+            "text": " my friend, it means generative ai,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1030.0,
+            "end": 1032.0,
+            "text": " what is generative ai,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1032.0,
+            "end": 1036.0,
+            "text": " that the person who can generate the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1036.0,
+            "end": 1038.0,
+            "text": " this is not the kind of person,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1038.0,
+            "end": 1040.0,
+            "text": " where I have given a question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1040.0,
+            "end": 1042.0,
+            "text": " and his cross-ponding will be the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1042.0,
+            "end": 1046.0,
+            "text": " if you have given him any question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1046.0,
+            "end": 1049.0,
+            "text": " if he hasn't seen the question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1049.0,
+            "end": 1052.0,
+            "text": " then he can generate the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1052.0,
+            "end": 1054.0,
+            "text": " how he is doing it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1054.0,
+            "end": 1057.0,
+            "text": " he is doing it on a basis that he can predict the next number of pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1057.0,
+            "end": 1059.0,
+            "text": " he can predict the next word for you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1059.0,
+            "end": 1061.0,
+            "text": " so generative ai means,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1061.0,
+            "end": 1065.0,
+            "text": " he can generate a new data for you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1065.0,
+            "end": 1067.0,
+            "text": " this is generative ai,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1067.0,
+            "end": 1069.0,
+            "text": " this is not the first model,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1069.0,
+            "end": 1071.0,
+            "text": " where every question is fixed,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1071.0,
+            "end": 1076.0,
+            "text": " no, he himself has never seen the question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1076.0,
+            "end": 1078.0,
+            "text": " like we have seen,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1078.0,
+            "end": 1080.0,
+            "text": " if we give him any code,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1080.0,
+            "end": 1082.0,
+            "text": " then he can not see the code,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1082.0,
+            "end": 1084.0,
+            "text": " whatever code we have seen,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1084.0,
+            "end": 1088.0,
+            "text": " still he can correct the words of this code,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1088.0,
+            "end": 1090.0,
+            "text": " and how he can do it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1090.0,
+            "end": 1092.0,
+            "text": " he can do it this way,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1092.0,
+            "end": 1094.0,
+            "text": " even if he has not seen your code,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1094.0,
+            "end": 1097.0,
+            "text": " but he can predict and get the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1097.0,
+            "end": 1100.0,
+            "text": " this way all these models work,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1100.0,
+            "end": 1102.0,
+            "text": " what is the meaning of LLM,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1102.0,
+            "end": 1104.0,
+            "text": " large language model,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1104.0,
+            "end": 1106.0,
+            "text": " and what is the meaning of chat gpt,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1106.0,
+            "end": 1108.0,
+            "text": " you must have heard that what is the meaning of gpt,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1109.0,
+            "end": 1110.0,
+            "text": " gpt,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1113.0,
+            "end": 1115.0,
+            "text": " so gpt means generative,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1121.0,
+            "end": 1123.0,
+            "text": " generative means,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1123.0,
+            "end": 1125.0,
+            "text": " the answer which can generate,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1125.0,
+            "end": 1127.0,
+            "text": " p means pre-trained,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1127.0,
+            "end": 1131.0,
+            "text": " that I have trained this data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1131.0,
+            "end": 1132.0,
+            "text": " on some data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1132.0,
+            "end": 1134.0,
+            "text": " like a human,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1134.0,
+            "end": 1136.0,
+            "text": " if I have not studied the stock market,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1136.0,
+            "end": 1138.0,
+            "text": " then I cannot give the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1138.0,
+            "end": 1140.0,
+            "text": " but if I have read about it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1140.0,
+            "end": 1142.0,
+            "text": " then if someone asks me a question related to it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1142.0,
+            "end": 1144.0,
+            "text": " then I can give the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1144.0,
+            "end": 1146.0,
+            "text": " so the same model also does,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1146.0,
+            "end": 1148.0,
+            "text": " that first I have to train on some data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1148.0,
+            "end": 1151.0,
+            "text": " now I will ask any question related to that data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1151.0,
+            "end": 1153.0,
+            "text": " then he can give the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1153.0,
+            "end": 1156.0,
+            "text": " and the next is the transformer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1157.0,
+            "end": 1160.0,
+            "text": " how to transform the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1160.0,
+            "end": 1162.0,
+            "text": " that you think I have given the input tax,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1162.0,
+            "end": 1164.0,
+            "text": " you want me to create his image,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1164.0,
+            "end": 1166.0,
+            "text": " if I have given the input tax,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1166.0,
+            "end": 1168.0,
+            "text": " then I want to generate the video,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1168.0,
+            "end": 1170.0,
+            "text": " so he says that how can we transform the data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1170.0,
+            "end": 1172.0,
+            "text": " so here is your generative pre-trained transform model,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1172.0,
+            "end": 1174.0,
+            "text": " gpt model is this,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1174.0,
+            "end": 1176.0,
+            "text": " so after today,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1176.0,
+            "end": 1178.0,
+            "text": " if someone asks you a question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1178.0,
+            "end": 1180.0,
+            "text": " like today you will see the real,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1180.0,
+            "end": 1182.0,
+            "text": " that chat gpt is the model,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1182.0,
+            "end": 1184.0,
+            "text": " they cannot give the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1184.0,
+            "end": 1186.0,
+            "text": " they can give it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1186.0,
+            "end": 1188.0,
+            "text": " and today we saw how they can give it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1188.0,
+            "end": 1190.0,
+            "text": " now you will say,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1190.0,
+            "end": 1192.0,
+            "text": " if we have a doubt here,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1192.0,
+            "end": 1194.0,
+            "text": " let us suppose,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1194.0,
+            "end": 1196.0,
+            "text": " I ask the chat gpt the same question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1196.0,
+            "end": 1198.0,
+            "text": " how are you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1198.0,
+            "end": 1200.0,
+            "text": " like I saw here,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1200.0,
+            "end": 1202.0,
+            "text": " how are you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1202.0,
+            "end": 1204.0,
+            "text": " again I asked the same question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1204.0,
+            "end": 1206.0,
+            "text": " now he gives a different answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1206.0,
+            "end": 1208.0,
+            "text": " every time,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1208.0,
+            "end": 1210.0,
+            "text": " here again I am still doing great,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1210.0,
+            "end": 1212.0,
+            "text": " how about you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1212.0,
+            "end": 1214.0,
+            "text": " everything going well on your end,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1214.0,
+            "end": 1216.0,
+            "text": " same question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1216.0,
+            "end": 1218.0,
+            "text": " now how is this happening,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1218.0,
+            "end": 1220.0,
+            "text": " how is this happening,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1220.0,
+            "end": 1222.0,
+            "text": " same question, he is generating different answers,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1222.0,
+            "end": 1224.0,
+            "text": " because he did not store the data,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1224.0,
+            "end": 1226.0,
+            "text": " as we were thinking,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1226.0,
+            "end": 1228.0,
+            "text": " now how is this happening,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1228.0,
+            "end": 1230.0,
+            "text": " so I will give you the answer,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1230.0,
+            "end": 1232.0,
+            "text": " this is our predictive model,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1232.0,
+            "end": 1234.0,
+            "text": " if I tell you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1234.0,
+            "end": 1236.0,
+            "text": " next number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1236.0,
+            "end": 1238.0,
+            "text": " what will be next number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1238.0,
+            "end": 1240.0,
+            "text": " now many of you will say,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1240.0,
+            "end": 1242.0,
+            "text": " next number can be 8,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1242.0,
+            "end": 1244.0,
+            "text": " and some will say,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1244.0,
+            "end": 1246.0,
+            "text": " next number can be 7,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1246.0,
+            "end": 1248.0,
+            "text": " next number can be anything,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1248.0,
+            "end": 1250.0,
+            "text": " I gave you number in 1,2,4,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1250.0,
+            "end": 1252.0,
+            "text": " 8 can be 7,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1252.0,
+            "end": 1254.0,
+            "text": " how can 8 be 8, I double double,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1254.0,
+            "end": 1256.0,
+            "text": " and 7 can be,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1256.0,
+            "end": 1258.0,
+            "text": " if I added 1 on 1,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1258.0,
+            "end": 1260.0,
+            "text": " then 2,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1260.0,
+            "end": 1262.0,
+            "text": " then 4,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1262.0,
+            "end": 1264.0,
+            "text": " so you are seeing,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1264.0,
+            "end": 1266.0,
+            "text": " how different answers are generated on pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1266.0,
+            "end": 1268.0,
+            "text": " how can they be generated,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1268.0,
+            "end": 1270.0,
+            "text": " they can study pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1270.0,
+            "end": 1272.0,
+            "text": " and in their own way,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1272.0,
+            "end": 1274.0,
+            "text": " it is not necessary to always give you"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1274.0,
+            "end": 1276.0,
+            "text": " 230,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1276.0,
+            "end": 1278.0,
+            "text": " so behind the scenes,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1278.0,
+            "end": 1280.0,
+            "text": " can they study pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1280.0,
+            "end": 1282.0,
+            "text": " or can they see other pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1282.0,
+            "end": 1284.0,
+            "text": " or can they study after 230,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1284.0,
+            "end": 1286.0,
+            "text": " now we are asking,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1286.0,
+            "end": 1288.0,
+            "text": " I am fine,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1288.0,
+            "end": 1290.0,
+            "text": " the concept is,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1290.0,
+            "end": 1292.0,
+            "text": " I am fine,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1292.0,
+            "end": 1294.0,
+            "text": " in Hindi,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1294.0,
+            "end": 1296.0,
+            "text": " I am fine,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1296.0,
+            "end": 1298.0,
+            "text": " so any number can be generated,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1298.0,
+            "end": 1300.0,
+            "text": " it depends on the pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1300.0,
+            "end": 1302.0,
+            "text": " how they are analyzing pattern,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1302.0,
+            "end": 1304.0,
+            "text": " what is the possibility,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1304.0,
+            "end": 1306.0,
+            "text": " you have understood today,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1306.0,
+            "end": 1308.0,
+            "text": " whatever I have taught you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1308.0,
+            "end": 1310.0,
+            "text": " so comment,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1310.0,
+            "end": 1312.0,
+            "text": " today we have got the taste,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1312.0,
+            "end": 1314.0,
+            "text": " and we have got the pleasure,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1314.0,
+            "end": 1316.0,
+            "text": " today we have understood tokenization,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1316.0,
+            "end": 1318.0,
+            "text": " tokenization means,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1318.0,
+            "end": 1320.0,
+            "text": " that you have a sentence,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1320.0,
+            "end": 1322.0,
+            "text": " then it will create a token,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1322.0,
+            "end": 1324.0,
+            "text": " because our system,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1324.0,
+            "end": 1326.0,
+            "text": " it understands the number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1326.0,
+            "end": 1328.0,
+            "text": " it can easily predict the number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1328.0,
+            "end": 1330.0,
+            "text": " it does not understand your sentence,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1330.0,
+            "end": 1332.0,
+            "text": " so what we did,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1332.0,
+            "end": 1334.0,
+            "text": " is that,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1334.0,
+            "end": 1336.0,
+            "text": " it is generating a number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1336.0,
+            "end": 1338.0,
+            "text": " and then it generates a number,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1338.0,
+            "end": 1340.0,
+            "text": " so if it sees a new question,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1340.0,
+            "end": 1342.0,
+            "text": " then it can answer it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1342.0,
+            "end": 1344.0,
+            "text": " so how is it able to see,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1344.0,
+            "end": 1346.0,
+            "text": " today we proved it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1346.0,
+            "end": 1348.0,
+            "text": " so if you have enjoyed today's lecture,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1348.0,
+            "end": 1350.0,
+            "text": " then write it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1350.0,
+            "end": 1352.0,
+            "text": " if you enjoyed, then share it,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1352.0,
+            "end": 1354.0,
+            "text": " link it in your group,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1354.0,
+            "end": 1356.0,
+            "text": " link it in twitter,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1356.0,
+            "end": 1358.0,
+            "text": " share it everywhere,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1358.0,
+            "end": 1360.0,
+            "text": " this is the best video,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1360.0,
+            "end": 1362.0,
+            "text": " how did anyone tell you,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1362.0,
+            "end": 1364.0,
+            "text": " how is it working,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1364.0,
+            "end": 1366.0,
+            "text": " I will meet you in the next video,"
+        },
+        {
+            "number": "1",
+            "title": "Introduction To Generative AI",
+            "start": 1366.0,
+            "end": 1368.0,
+            "text": " till then, Jai Hind, Jai Bharat,"
+        }
+    ],
+    "text": " Let me ask you a question. Can you give any answer to a question that you have never seen in your life? You will say it as maximum as possible. Brother, no. When I have not seen that problem, how can I give the answer to it? So today I am going to prove you wrong, my friend. So we are starting our journey series with zero, how our chat GPT works behind the scenes. What is the AI agent? How can we build them ourselves? What is the MCV server? I know there are a lot of technical terms coming in front of you. But we will start with zero. I will try not to use too much technical terms and when I do, then you make that sense. During this series, I will drop a video every weekend for you. And you follow this series and your AI understanding is zero. If you do not even know the coding, if you have done 11-tals, then you can follow this series. You just have to use common sense here. And I am going to use the first thought principle during this series. With which your understanding is better. There are many people who do not know what the first thought principle means. So you will understand that too during this series. So let's start this series. Like and comment. It depends on you. The more likes and comments you see, the better the series will be. And I will put it in that advanced project. So let's start. Now the first question is what is the meaning of this gen i? I will tell it at the end. First of all, we open the chat GPT and we try to understand. If I ask him a question, how are you? How is this question being answered? I asked him a question here. He said, I am doing well. Thanks for asking. How about you? What is on your mind? I asked the chat GPT a question. Suppose this is my chat GPT. If I meet him, I asked him this question. Hi, how are you? Yes, ask him like this. And he gave me the answer. He gave me this. He gave me this. He gave me this little. But how did this answer generate this? I asked the chat GPT. We call this chat GPT. I asked the question and he gave me this answer. But how did he give this? We never thought about it. So we use the first thought principle here. What can we do? How will it be done? What will he do? Like, hi, how are you? So this is our question. And what did he do? His cross-bonding. This answer, he stored it in memory. He stored it in memory. Whenever this question is asked to me, I will give this answer. Do you think that he must have stored it in the same way? My friend does not store things in the same way. In his database or in memory. If I ask this question, I have to give this answer. He does not work like this. Because first of all, we have to catch the user's behavior. Because the user can ask any question. Look, first of all, our number of questions can be infinite. But it is not possible for us to keep the answer of every question in our database or in the category. If this question is asked to me, I will give this answer. Like if I ask today, how is the weather today? So what will he do? Will he do that he will store whatever his cross-bonding answer is? Now look, what is the user? The user can even say wrongly. Hi, how is you? You should understand its meaning. Even then, it generates a response. You must have seen that when you write a code and there is an error in your code. You give that code to the chat GPT and the chat GPT says to correct it. And the chat GPT corrects you. So do you think that the code you have written before, because we can write the code in our own way? Yes. Will he have written the code exactly or have seen it? And his cross-bonding will have stored the answer before. If a user comes, he has given this code, I will correct it and make it like this. Because you gave the code in a different way, a different variable name, a different function name. Still he understands it and generates a correct output for you. So he doesn't work on this model that he has already stored the answer of every question. He doesn't follow it at all. This is what we thought about the principle that we thought that maybe he would do things like this. And then we have disproved it that he will not do it like this. Because he will never be able to answer the new question. We ask new questions in our life from chat GPT. We can ask him in Hindi. We can ask him in Spanish. So it is not possible for me to keep the answer of the question here in store. This question is this answer. This question is this answer. This is not possible. One is that my database will increase its memory. And my chat GPT model will not give an efficient answer. You must have seen that he can give a different answer of the same question. You haven't seen it. So how does he work? So here we, as we give the answer of a question, we tried to create chat GPT. Means brother, if you want to study AI, we first have to pay attention that this is the work of this model. Now I asked you a question in the beginning. Can you give an answer of a question that you have not heard about till date? You said no. I can't give it. Come on, I will prove it wrong. You haven't seen this question till date. This is my first number. This is my second number. This is my third number. And this is my fourth number. Have you ever seen this exact question? 10,000, 11,000, 12,000, 13,000. What will be the next number? The next number will be 14,000. Have you ever seen this exact question? You haven't seen it in your life. But how did you give this answer? Ask the question. Brother, there is a reasoning here. Here I have used my analytical mind that I have only seen the pattern in between. So if I get a pattern once that there is a difference of 1000 in between, then I can also tell the next number. That what is going to be our next number. Even if I haven't seen a question, I can tell you this. 10,000, 12,000, 13,000. What will be the next number? Have you ever seen this exact pattern before? Have you ever seen this exact question before? No. But still you can generate the next number. You said that the next number is 10,40,000. You can say that. So we have used this principle to make our chat gpd. Now how did we do that? This is also a question. Brother, I understood this. Here I have used reasoning. Even if I haven't seen an exact question, but while using my reasoning that I have seen the pattern in between. Because I have solved the problem of this pattern type. So I gave it an answer. So look, the model of our chat gpd. If I call it chat gpd. So if I have trained it on something, it can give me any answer behind it. Suppose I have trained it on the stock market. So if you ask any question related to the stock market, it can give the answer. Because it is being trained on it. Like we are. I am a human being. If I have read 500 books related to the stock market. Now I am asking you any question related to the stock market. You can give the answer. You can give it. You can make it. The answer is the same. We train our model. You can train it on this data. And once it is trained, if I ask any question related to you, it can give the answer. Now how is it working? We try to understand it. Like I asked the question here. It is called. Hi. How are you? Okay. So it will say that I am fine. So how does this answer generate? We try to understand it once. How does this answer generate? So you gave the answer in the input. Hi. How are you? Yes. So it catches the whole question. And you gave the input. What is the charge video? Some piece of code. Like our code says that I have to get 3 card factorial. So I can write code. It is the same. You gave the input from here. It will generate its output from here. So let's reduce it a little so that we can see. So how will it generate its output? Suppose it generates the answer of Hi. I am fine. Okay. So how does it do? So you sent it to Hi. So it will catch the whole answer. And in it, it will try to predict the next word. Who? Next word. So what is the next word? I. So it predicts the I. So what does it do? It will catch the whole answer. Again it will put it in the input. And again it predicts the next word. Next word. It predicts the next word. I am. Next is M. Again it will catch the whole question. And it will give it in the input. And again it will try to generate the next word. What will be the next word? I am fine. And as soon as it generates it, Yes, I am going to give this answer. So it will take out the I am fine one from here. And it will give the user the output. That I am fine. You asked the question, how did it do? It takes the whole input to the high-over-U. And it does it simply. It will generate the next word. It will catch the string again. And it will try to generate the next word. Like M. Again it will give the whole string in the input. And it will try to generate the next word. Which is fine. Once it generates everything, It will reply you in the final result. So what does it do? It is simply predicting the next word. It is not doing anything else. What is your next word going to be? It is just doing it like we were looking at the pattern here. If I tell you what is the next 5 numbers going to be. So what will it do? 10, 11, 12, 13, 14, 15. So you know what will be the next number? 16,000. What will be the next number? 17,000. So at one time you are predicting the next number. So it is doing the same here. It is trying to predict the next word simply. It is making sense here. Yes. Now you will think how it is doing it? How is it able to predict the next word? So here we use tokenization. Whose tokenization? Like I say here. Hi, how are you? What is tokenization? Many children say that this is a technical term. What does tokenization mean? My friends, nothing. We all know that our computer always understands the number. It does not understand the meaning of this word at all. What does hi, how are you? It does not know anything. So what does it do? It starts making a token. Like it made a token of hi. Then what did it do? It made a token of how. Why is it a token? I will explain it to you now. You do not have to worry. So you know it made a token of it. Then it caught the next person. It made a token of this R-cabbage and this U-cabbage made a token. Now how is this token made? What base is it making? Look, this is a tokenization process. This is different from the Chaiji Puri, Deep Sikh. Every model has a tokenization process. So here we can go to the tokenization app and find out. Like this tokenizer-versal.app. You can come and see it. Like I ask someone here. Hi, how are you? So you can see that its cross-ponding. It generated this token. For what? For GPT-4. For every model, it is giving here. How does it create the token? So the meaning of token is nothing. Like it is hi, it made a token of it. It made a token of how. It made a token of R. It made a token of U. It made a token of every K-cross-ponding. Now what is this number? I do not understand this number. So what does it do? When it made a token of it. In the tokenization process. How are you? I said this model can depend on it. Anyone can do this. Just make a token of HI. So we will make a token of HI. How, R, U. What is the benefit of making a token? That it will generate this high-cross-ponding. Which is pre-built by us. That high-cross-ponding will be our token number. So suppose here it has stored. The high-cross-ponding number is our 36. The number of how-cross-ponding is our 29. The number of our R-cross-ponding is our 1231. And the number of our U-cross-ponding is our 320. I have taken the random number. And this is our model. The difference between the details of the high-cross-ponding and the number of the U-cross-ponding. Now what will it do? It will be easy for it. Because it knows that it will give us our 36, 29, 1231 and 320. Now you will understand why it made a tokenization. Now what will it do? It will give the number of our ChageBT model. This number goes to ChageBT. Now what is the work of ChageBT? It tries to find patterns on these numbers. This number, this number, this number. So it finds patterns on their customers and generates a next number. Yes, I have friends. What will it do? It will find patterns on them. ChageBT. And it is trained on it. Don't understand how ChageBT finds the next number. Like we are human. We did some analysis. Like 10,000, 11,000, 12,000, 13,000, 14,000. So we saw the difference of 1000. So we had predicted the next number. So this model is trained on it that it will be able to predict the next number. That it will see this number. So now it will predict the next number. So assume that it has predicted the next number. I will copy it. That was 230. Okay. So you can understand the meaning of 230. Okay. Again, what did it do? Did it give it input again? Yes. Now it will say to predict the next number. It is telling ChageBT to predict the next number. So ChageBT will catch it and try to predict the next number for you. So the next number that it predicted, assume that it is this. If you see the number, if you see 230, assume that it is 78. I mean it is looking for a pattern in between. We are so hard to find such a person. What will be the pattern in between? We can't see it. But it can predict ChageBT. Okay. Now it saw this. Now again, it gave it input. Then it said to try to find the next one. The next one. So it predicted the next number. It assumed that it has predicted it. 12. Okay. Yes. Now it stopped here. So the final answer that you have got, this ChageBT has given you the answer. Where I know, hi, how are you? We don't know what the meaning of 230 is right now. What is the meaning of 78? What is the meaning of 12? So this is, it will allocate the number of every word in one. Similarly, the number allocated to 230 will be allocated. Suppose the number allocated to 230 is i. What is it? It means i. The number allocated to 78 means m. And the meaning of 12 is fine. This is how. And that answer will give you the final answer. So things are working behind the scene in this way. As we have seen, if I say to you, ask a table. Ask a table. in ascetable, we have a number of all characters, every... open it as we have ascetable here, we know that every number of cross-ponding as we see our character, if I see abcd, where is abcd? here it is, number of cross-ponding is 65, number of bk cross-ponding is 66, number of ck cross-ponding is 67, number of dk cross-ponding is 68 because computer doesn't understand number, so the tokenizer has assigned every word to a token, assigned a number, and after that, the work of chat gbd has become easy, that he has to see this number, and try to find the pattern in between this number, and once he got the pattern, he has to predict the next number, and he has to predict the next number, but this is the way of train, he can predict the next number, he has given it in input, and he has given it in input, and after that, I get the final result, so he has already stored the meaning of 230, that 230 means, and 12 means fine, so he has generated the result, so have you cleared this, how are you doing this work? yes, we have got an idea today, what is the meaning of Jainai, what is the meaning of Jainai, my friend, it means generative ai, what is generative ai, that the person who can generate the answer, this is not the kind of person, where I have given a question, and his cross-ponding will be the answer, if you have given him any question, if he hasn't seen the question, then he can generate the answer, how he is doing it, he is doing it on a basis that he can predict the next number of pattern, he can predict the next word for you, so generative ai means, he can generate a new data for you, this is generative ai, this is not the first model, where every question is fixed, no, he himself has never seen the question, like we have seen, if we give him any code, then he can not see the code, whatever code we have seen, still he can correct the words of this code, and how he can do it, he can do it this way, even if he has not seen your code, but he can predict and get the answer, this way all these models work, what is the meaning of LLM, large language model, and what is the meaning of chat gpt, you must have heard that what is the meaning of gpt, gpt, so gpt means generative, generative means, the answer which can generate, p means pre-trained, that I have trained this data, on some data, like a human, if I have not studied the stock market, then I cannot give the answer, but if I have read about it, then if someone asks me a question related to it, then I can give the answer, so the same model also does, that first I have to train on some data, now I will ask any question related to that data, then he can give the answer, and the next is the transformer, how to transform the answer, that you think I have given the input tax, you want me to create his image, if I have given the input tax, then I want to generate the video, so he says that how can we transform the data, so here is your generative pre-trained transform model, gpt model is this, so after today, if someone asks you a question, like today you will see the real, that chat gpt is the model, they cannot give the answer, they can give it, and today we saw how they can give it, now you will say, if we have a doubt here, let us suppose, I ask the chat gpt the same question, how are you, like I saw here, how are you, again I asked the same question, now he gives a different answer, every time, here again I am still doing great, how about you, everything going well on your end, same question, now how is this happening, how is this happening, same question, he is generating different answers, because he did not store the data, as we were thinking, now how is this happening, so I will give you the answer, this is our predictive model, if I tell you, next number, what will be next number, now many of you will say, next number can be 8, and some will say, next number can be 7, next number can be anything, I gave you number in 1,2,4, 8 can be 7, how can 8 be 8, I double double, and 7 can be, if I added 1 on 1, then 2, then 4, so you are seeing, how different answers are generated on pattern, how can they be generated, they can study pattern, and in their own way, it is not necessary to always give you 230, so behind the scenes, can they study pattern, or can they see other pattern, or can they study after 230, now we are asking, I am fine, the concept is, I am fine, in Hindi, I am fine, so any number can be generated, it depends on the pattern, how they are analyzing pattern, what is the possibility, you have understood today, whatever I have taught you, so comment, today we have got the taste, and we have got the pleasure, today we have understood tokenization, tokenization means, that you have a sentence, then it will create a token, because our system, it understands the number, it can easily predict the number, it does not understand your sentence, so what we did, is that, it is generating a number, and then it generates a number, so if it sees a new question, then it can answer it, so how is it able to see, today we proved it, so if you have enjoyed today's lecture, then write it, if you enjoyed, then share it, link it in your group, link it in twitter, share it everywhere, this is the best video, how did anyone tell you, how is it working, I will meet you in the next video, till then, Jai Hind, Jai Bharat,"
+}

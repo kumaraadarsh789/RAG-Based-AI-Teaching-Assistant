@@ -1,0 +1,7 @@
+I'd be happy to help you with your Generative AI course.
+
+So, you're asking where LLM is taught? Well, in our course, we cover the topic of Large Language Models (LLMs) in detail. Specifically, in Video 2, starting from timestamp 1753 seconds, we discuss how LLMs work and answer questions like yours about achieving specific goals with these models.
+
+If you're interested in learning more about LLMs, I'd recommend checking out that video. You can find it by navigating to the course page, clicking on Video 2, and then jumping straight to the timestamp 1753 seconds. That's where our discussion on how LLMs work begins.
+
+Let me know if you have any other questions or if there's anything else I can help you with! 

@@ -1,0 +1,5022 @@
+[
+    {
+        "start": 0.0,
+        "end": 2.2800000000000002,
+        "text": " let me ask you a question"
+    },
+    {
+        "start": 2.2800000000000002,
+        "end": 6.0,
+        "text": " can you answer a question"
+    },
+    {
+        "start": 6.0,
+        "end": 10.68,
+        "text": " which you have never seen in your life"
+    },
+    {
+        "start": 10.68,
+        "end": 14.280000000000001,
+        "text": " maximum of you will say no"
+    },
+    {
+        "start": 14.280000000000001,
+        "end": 16.68,
+        "text": " when I have not seen that problem till date"
+    },
+    {
+        "start": 16.68,
+        "end": 18.68,
+        "text": " then how can I answer it"
+    },
+    {
+        "start": 18.68,
+        "end": 23.28,
+        "text": " so today I am going to do this wrong proof to you my friend"
+    },
+    {
+        "start": 23.28,
+        "end": 28.12,
+        "text": " so we are starting our jnayi series from zero"
+    },
+    {
+        "start": 28.12,
+        "end": 31.560000000000002,
+        "text": " how our chat gpt works behind the scenes"
+    },
+    {
+        "start": 31.560000000000002,
+        "end": 33.56,
+        "text": " what are ai agents"
+    },
+    {
+        "start": 33.56,
+        "end": 35.56,
+        "text": " how can we build them ourselves"
+    },
+    {
+        "start": 35.56,
+        "end": 36.8,
+        "text": " what are mcv servers"
+    },
+    {
+        "start": 36.8,
+        "end": 39.68,
+        "text": " I know many technical terms are coming in front of you"
+    },
+    {
+        "start": 39.68,
+        "end": 42.400000000000006,
+        "text": " but we will start from zero"
+    },
+    {
+        "start": 42.400000000000006,
+        "end": 45.64,
+        "text": " I will try not to use too many technical terms"
+    },
+    {
+        "start": 45.64,
+        "end": 48.72,
+        "text": " and when I do, make you sense those things"
+    },
+    {
+        "start": 48.72,
+        "end": 53.36,
+        "text": " so during this series I will drop a video for you every weekend"
+    },
+    {
+        "start": 53.36,
+        "end": 55.36,
+        "text": " and you follow this series"
+    },
+    {
+        "start": 55.36,
+        "end": 60.72,
+        "text": " and if you have not been able to understand the code of your ai"
+    },
+    {
+        "start": 60.72,
+        "end": 64.32,
+        "text": " if you have done 11th and 12th then you can follow this series"
+    },
+    {
+        "start": 64.32,
+        "end": 67.36,
+        "text": " you just have to use common sense"
+    },
+    {
+        "start": 67.36,
+        "end": 71.2,
+        "text": " and I am going to use first thought principle during this series"
+    },
+    {
+        "start": 71.2,
+        "end": 74.24,
+        "text": " which will make your understanding better"
+    },
+    {
+        "start": 74.24,
+        "end": 77.84,
+        "text": " many people do not know what first thought principle means"
+    },
+    {
+        "start": 77.84,
+        "end": 80.16,
+        "text": " so you will understand that too during this series"
+    },
+    {
+        "start": 80.16,
+        "end": 82.16,
+        "text": " so let's start this series"
+    },
+    {
+        "start": 82.16,
+        "end": 84.52,
+        "text": " like and comment it depends on you"
+    },
+    {
+        "start": 84.52,
+        "end": 87.64,
+        "text": " the more likes and comments I get, the better this series will be"
+    },
+    {
+        "start": 87.64,
+        "end": 89.64,
+        "text": " and I will put more advanced projects in it"
+    },
+    {
+        "start": 89.64,
+        "end": 91.64,
+        "text": " so let's start"
+    },
+    {
+        "start": 91.64,
+        "end": 93.64,
+        "text": " now the first question you will ask is"
+    },
+    {
+        "start": 93.64,
+        "end": 95.24,
+        "text": " what is the meaning of jnayi"
+    },
+    {
+        "start": 95.24,
+        "end": 96.84,
+        "text": " I will tell you this in the last"
+    },
+    {
+        "start": 96.84,
+        "end": 98.6,
+        "text": " first we open chat gpt"
+    },
+    {
+        "start": 98.6,
+        "end": 100.6,
+        "text": " and we try to understand"
+    },
+    {
+        "start": 100.6,
+        "end": 102.44,
+        "text": " if I ask him a question"
+    },
+    {
+        "start": 102.44,
+        "end": 103.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 103.96,
+        "end": 105.96,
+        "text": " how is he able to answer this question"
+    },
+    {
+        "start": 106.67999999999999,
+        "end": 108.67999999999999,
+        "text": " like I asked him a question"
+    },
+    {
+        "start": 108.67999999999999,
+        "end": 109.72,
+        "text": " hi how are you"
+    },
+    {
+        "start": 109.72,
+        "end": 110.72,
+        "text": " so he said"
+    },
+    {
+        "start": 110.72,
+        "end": 112.72,
+        "text": " I am doing well thanks for asking"
+    },
+    {
+        "start": 112.72,
+        "end": 113.72,
+        "text": " how about you"
+    },
+    {
+        "start": 113.72,
+        "end": 115.72,
+        "text": " what is on your mind"
+    },
+    {
+        "start": 115.72,
+        "end": 117.24,
+        "text": " I asked chat gpt a question"
+    },
+    {
+        "start": 117.24,
+        "end": 118.24,
+        "text": " so let's say"
+    },
+    {
+        "start": 118.24,
+        "end": 119.4,
+        "text": " this is my chat gpt"
+    },
+    {
+        "start": 119.4,
+        "end": 120.56,
+        "text": " if I meet him"
+    },
+    {
+        "start": 120.56,
+        "end": 121.84,
+        "text": " so I asked him this question"
+    },
+    {
+        "start": 121.84,
+        "end": 122.84,
+        "text": " hi how are you"
+    },
+    {
+        "start": 122.84,
+        "end": 123.28,
+        "text": " yes"
+    },
+    {
+        "start": 123.28,
+        "end": 124.08,
+        "text": " I asked him like this"
+    },
+    {
+        "start": 124.08,
+        "end": 124.68,
+        "text": " yes"
+    },
+    {
+        "start": 124.68,
+        "end": 126.88,
+        "text": " and he gave me his answer"
+    },
+    {
+        "start": 126.88,
+        "end": 127.88,
+        "text": " that brother"
+    },
+    {
+        "start": 127.88,
+        "end": 128.88,
+        "text": " this is mine"
+    },
+    {
+        "start": 128.88,
+        "end": 130.88,
+        "text": " let's make it a little smaller"
+    },
+    {
+        "start": 130.88,
+        "end": 132.6,
+        "text": " so he gave me this answer"
+    },
+    {
+        "start": 132.6,
+        "end": 136.48,
+        "text": " but how did this chat gpt model generate this answer"
+    },
+    {
+        "start": 136.48,
+        "end": 137.16,
+        "text": " this"
+    },
+    {
+        "start": 137.16,
+        "end": 138.16,
+        "text": " I asked chat gpt"
+    },
+    {
+        "start": 138.16,
+        "end": 140.16,
+        "text": " we call it chat gpt"
+    },
+    {
+        "start": 141.6,
+        "end": 142.36,
+        "text": " this"
+    },
+    {
+        "start": 142.36,
+        "end": 143.36,
+        "text": " I asked him a question"
+    },
+    {
+        "start": 143.36,
+        "end": 144.76000000000002,
+        "text": " and he gave me this answer"
+    },
+    {
+        "start": 144.76000000000002,
+        "end": 145.76000000000002,
+        "text": " but how did he give"
+    },
+    {
+        "start": 145.76000000000002,
+        "end": 147.64000000000001,
+        "text": " we never thought about it"
+    },
+    {
+        "start": 147.64000000000001,
+        "end": 149.64000000000001,
+        "text": " so we use first thought principle here"
+    },
+    {
+        "start": 151.16000000000003,
+        "end": 152.16000000000003,
+        "text": " what can we do"
+    },
+    {
+        "start": 152.16000000000003,
+        "end": 152.96,
+        "text": " how did he do"
+    },
+    {
+        "start": 152.96,
+        "end": 154.96,
+        "text": " maybe he must have done"
+    },
+    {
+        "start": 154.96,
+        "end": 156.96,
+        "text": " like hi how are you"
+    },
+    {
+        "start": 156.96,
+        "end": 158.96,
+        "text": " so this was our question"
+    },
+    {
+        "start": 158.96,
+        "end": 159.96,
+        "text": " and what did he do"
+    },
+    {
+        "start": 159.96,
+        "end": 160.96,
+        "text": " his corresponding"
+    },
+    {
+        "start": 160.96,
+        "end": 161.96,
+        "text": " this answer"
+    },
+    {
+        "start": 161.96,
+        "end": 165.96,
+        "text": " he must have stored it in his memory"
+    },
+    {
+        "start": 165.96,
+        "end": 166.96,
+        "text": " this"
+    },
+    {
+        "start": 166.96,
+        "end": 168.96,
+        "text": " whenever this question will be asked from me"
+    },
+    {
+        "start": 168.96,
+        "end": 170.96,
+        "text": " so I will give him this answer"
+    },
+    {
+        "start": 170.96,
+        "end": 172.96,
+        "text": " do you think he must have stored it like this"
+    },
+    {
+        "start": 172.96,
+        "end": 173.96,
+        "text": " my friend"
+    },
+    {
+        "start": 173.96,
+        "end": 175.96,
+        "text": " he doesn't store things like this"
+    },
+    {
+        "start": 175.96,
+        "end": 177.96,
+        "text": " in his database or memory"
+    },
+    {
+        "start": 177.96,
+        "end": 179.96,
+        "text": " that if this question is asked to me"
+    },
+    {
+        "start": 179.96,
+        "end": 180.96,
+        "text": " then I have to give this answer"
+    },
+    {
+        "start": 180.96,
+        "end": 181.96,
+        "text": " it doesn't work like this"
+    },
+    {
+        "start": 181.96,
+        "end": 185.96,
+        "text": " because first of all we have to catch the user's behavior"
+    },
+    {
+        "start": 185.96,
+        "end": 187.96,
+        "text": " because the user can ask any question"
+    },
+    {
+        "start": 187.96,
+        "end": 188.96,
+        "text": " see"
+    },
+    {
+        "start": 188.96,
+        "end": 191.96,
+        "text": " first our number of questions can be infinite"
+    },
+    {
+        "start": 191.96,
+        "end": 193.96,
+        "text": " and it is not possible for us"
+    },
+    {
+        "start": 193.96,
+        "end": 195.96,
+        "text": " that I store the answer of every question"
+    },
+    {
+        "start": 195.96,
+        "end": 197.96,
+        "text": " in my database or chat gpt"
+    },
+    {
+        "start": 197.96,
+        "end": 199.96,
+        "text": " that if this question is asked to me"
+    },
+    {
+        "start": 199.96,
+        "end": 200.96,
+        "text": " then I will give this answer"
+    },
+    {
+        "start": 200.96,
+        "end": 201.96,
+        "text": " like if I ask you"
+    },
+    {
+        "start": 201.96,
+        "end": 203.96,
+        "text": " how is the weather today"
+    },
+    {
+        "start": 206.96,
+        "end": 208.96,
+        "text": " so what will he do"
+    },
+    {
+        "start": 208.96,
+        "end": 209.96,
+        "text": " will he do like this"
+    },
+    {
+        "start": 209.96,
+        "end": 211.96,
+        "text": " that whatever the corresponding answer is"
+    },
+    {
+        "start": 211.96,
+        "end": 212.96,
+        "text": " he will store it"
+    },
+    {
+        "start": 213.96,
+        "end": 214.96,
+        "text": " now see"
+    },
+    {
+        "start": 214.96,
+        "end": 215.96,
+        "text": " what is the user"
+    },
+    {
+        "start": 215.96,
+        "end": 217.96,
+        "text": " user can also say wrong english"
+    },
+    {
+        "start": 217.96,
+        "end": 218.96,
+        "text": " hi"
+    },
+    {
+        "start": 218.96,
+        "end": 220.96,
+        "text": " how is you"
+    },
+    {
+        "start": 221.96,
+        "end": 223.96,
+        "text": " he should also understand the meaning of this"
+    },
+    {
+        "start": 223.96,
+        "end": 225.96,
+        "text": " then also it generates a response for you"
+    },
+    {
+        "start": 225.96,
+        "end": 226.96,
+        "text": " you must have seen"
+    },
+    {
+        "start": 226.96,
+        "end": 227.96,
+        "text": " when you write code"
+    },
+    {
+        "start": 227.96,
+        "end": 229.96,
+        "text": " and whenever there is an error in your code"
+    },
+    {
+        "start": 229.96,
+        "end": 231.96,
+        "text": " then you give that code to chat gpt"
+    },
+    {
+        "start": 231.96,
+        "end": 233.96,
+        "text": " and you tell chat gpt to correct it"
+    },
+    {
+        "start": 233.96,
+        "end": 235.96,
+        "text": " and chat gpt corrects it"
+    },
+    {
+        "start": 235.96,
+        "end": 237.96,
+        "text": " so do you think"
+    },
+    {
+        "start": 237.96,
+        "end": 239.96,
+        "text": " the code that chat gpt wrote"
+    },
+    {
+        "start": 239.96,
+        "end": 241.96,
+        "text": " because we can write code in our own way"
+    },
+    {
+        "start": 241.96,
+        "end": 243.96,
+        "text": " did he write that code exactly"
+    },
+    {
+        "start": 243.96,
+        "end": 245.96,
+        "text": " or he must have seen it"
+    },
+    {
+        "start": 245.96,
+        "end": 247.96,
+        "text": " and he must have stored the corresponding answer"
+    },
+    {
+        "start": 247.96,
+        "end": 249.96,
+        "text": " that if a user comes"
+    },
+    {
+        "start": 249.96,
+        "end": 250.96,
+        "text": " and he gave this code"
+    },
+    {
+        "start": 250.96,
+        "end": 251.96,
+        "text": " then I will correct his answer"
+    },
+    {
+        "start": 251.96,
+        "end": 254.96,
+        "text": " because you gave the code a different name"
+    },
+    {
+        "start": 254.96,
+        "end": 255.96,
+        "text": " from a different type"
+    },
+    {
+        "start": 255.96,
+        "end": 257.96000000000004,
+        "text": " you gave a different function"
+    },
+    {
+        "start": 257.96000000000004,
+        "end": 258.96000000000004,
+        "text": " still he understands it"
+    },
+    {
+        "start": 258.96000000000004,
+        "end": 260.96000000000004,
+        "text": " and generates a correct output for you"
+    },
+    {
+        "start": 260.96000000000004,
+        "end": 262.96000000000004,
+        "text": " so he does not work on this model"
+    },
+    {
+        "start": 262.96000000000004,
+        "end": 265.96000000000004,
+        "text": " that he has already stored the answer of every question"
+    },
+    {
+        "start": 265.96000000000004,
+        "end": 267.96000000000004,
+        "text": " he does not follow this at all"
+    },
+    {
+        "start": 268.96000000000004,
+        "end": 270.96000000000004,
+        "text": " this is called first thought principle"
+    },
+    {
+        "start": 270.96000000000004,
+        "end": 272.96000000000004,
+        "text": " that we thought that he must have done things like this"
+    },
+    {
+        "start": 272.96000000000004,
+        "end": 274.96000000000004,
+        "text": " and then we disproved him"
+    },
+    {
+        "start": 274.96000000000004,
+        "end": 275.96000000000004,
+        "text": " that he will not do this"
+    },
+    {
+        "start": 275.96000000000004,
+        "end": 278.96000000000004,
+        "text": " otherwise he will never be able to answer a new question"
+    },
+    {
+        "start": 278.96000000000004,
+        "end": 281.96000000000004,
+        "text": " we ask new questions in our life from chat gpt"
+    },
+    {
+        "start": 281.96000000000004,
+        "end": 283.96000000000004,
+        "text": " we can ask him questions in hindi"
+    },
+    {
+        "start": 283.96000000000004,
+        "end": 284.96000000000004,
+        "text": " we can ask him questions in spanish"
+    },
+    {
+        "start": 284.96,
+        "end": 285.96,
+        "text": " so it is not possible for me"
+    },
+    {
+        "start": 285.96,
+        "end": 289.96,
+        "text": " that I will store the answer of millions of questions"
+    },
+    {
+        "start": 289.96,
+        "end": 291.96,
+        "text": " that this question is this answer"
+    },
+    {
+        "start": 291.96,
+        "end": 292.96,
+        "text": " this question is this answer"
+    },
+    {
+        "start": 292.96,
+        "end": 293.96,
+        "text": " this is not possible"
+    },
+    {
+        "start": 293.96,
+        "end": 294.96,
+        "text": " one is my database"
+    },
+    {
+        "start": 294.96,
+        "end": 295.96,
+        "text": " its memory will increase"
+    },
+    {
+        "start": 295.96,
+        "end": 297.96,
+        "text": " and my chat gpt model"
+    },
+    {
+        "start": 297.96,
+        "end": 299.96,
+        "text": " it will not give the answer so efficiently"
+    },
+    {
+        "start": 299.96,
+        "end": 300.96,
+        "text": " you must have seen"
+    },
+    {
+        "start": 300.96,
+        "end": 303.96,
+        "text": " that it can give the different answer of the same question"
+    },
+    {
+        "start": 303.96,
+        "end": 304.96,
+        "text": " have you seen it"
+    },
+    {
+        "start": 304.96,
+        "end": 306.96,
+        "text": " so how does this work"
+    },
+    {
+        "start": 306.96,
+        "end": 308.96,
+        "text": " so here we"
+    },
+    {
+        "start": 308.96,
+        "end": 309.96,
+        "text": " like we humans"
+    },
+    {
+        "start": 309.96,
+        "end": 311.96,
+        "text": " give the answer of a question"
+    },
+    {
+        "start": 311.96,
+        "end": 312.96,
+        "text": " in the same way"
+    },
+    {
+        "start": 312.96,
+        "end": 314.96,
+        "text": " we tried to create chat gpt"
+    },
+    {
+        "start": 314.96,
+        "end": 315.96,
+        "text": " means"
+    },
+    {
+        "start": 315.96,
+        "end": 319.96,
+        "text": " so if you want to read AI"
+    },
+    {
+        "start": 319.96,
+        "end": 320.96,
+        "text": " so we have to pay attention"
+    },
+    {
+        "start": 320.96,
+        "end": 323.96,
+        "text": " that it works like human"
+    },
+    {
+        "start": 323.96,
+        "end": 325.96,
+        "text": " similarly this model also works"
+    },
+    {
+        "start": 325.96,
+        "end": 328.96,
+        "text": " now I asked you a question in the starting"
+    },
+    {
+        "start": 328.96,
+        "end": 330.96,
+        "text": " can you give the answer of a question"
+    },
+    {
+        "start": 330.96,
+        "end": 332.96,
+        "text": " about which you have never heard"
+    },
+    {
+        "start": 332.96,
+        "end": 334.96,
+        "text": " so you said no"
+    },
+    {
+        "start": 334.96,
+        "end": 336.96,
+        "text": " I can't give"
+    },
+    {
+        "start": 336.96,
+        "end": 339.96,
+        "text": " ok I will prove you wrong"
+    },
+    {
+        "start": 339.96,
+        "end": 341.96,
+        "text": " till date you have not seen this question"
+    },
+    {
+        "start": 341.96,
+        "end": 344.96,
+        "text": " this is my first number"
+    },
+    {
+        "start": 344.96,
+        "end": 347.96,
+        "text": " this is my second number"
+    },
+    {
+        "start": 347.96,
+        "end": 349.96,
+        "text": " this is my third number"
+    },
+    {
+        "start": 349.96,
+        "end": 351.96,
+        "text": " and this is my fourth number"
+    },
+    {
+        "start": 351.96,
+        "end": 353.96,
+        "text": " have you ever seen this exact question"
+    },
+    {
+        "start": 353.96,
+        "end": 355.96,
+        "text": " that 10,000, 11,000, 12,000, 13,000"
+    },
+    {
+        "start": 355.96,
+        "end": 357.96,
+        "text": " what will be the next number"
+    },
+    {
+        "start": 357.96,
+        "end": 360.96,
+        "text": " next number will be 14,000"
+    },
+    {
+        "start": 360.96,
+        "end": 363.96,
+        "text": " have you ever seen this exact question"
+    },
+    {
+        "start": 363.96,
+        "end": 365.96,
+        "text": " never in your life"
+    },
+    {
+        "start": 365.96,
+        "end": 366.96,
+        "text": " you must have not seen it"
+    },
+    {
+        "start": 366.96,
+        "end": 368.96,
+        "text": " but how did you give the answer"
+    },
+    {
+        "start": 368.96,
+        "end": 369.96,
+        "text": " so ask me a question"
+    },
+    {
+        "start": 369.96,
+        "end": 370.96,
+        "text": " here is reasoning"
+    },
+    {
+        "start": 370.96,
+        "end": 372.96,
+        "text": " here I have used my analytical mind"
+    },
+    {
+        "start": 372.96,
+        "end": 375.96,
+        "text": " I have seen the pattern between them"
+    },
+    {
+        "start": 375.96,
+        "end": 377.96,
+        "text": " so if I get the pattern"
+    },
+    {
+        "start": 377.96,
+        "end": 379.96,
+        "text": " that there is a difference of 1000"
+    },
+    {
+        "start": 379.96,
+        "end": 381.96,
+        "text": " then I can tell the next number"
+    },
+    {
+        "start": 381.96,
+        "end": 383.96,
+        "text": " that what will be the next number"
+    },
+    {
+        "start": 383.96,
+        "end": 385.96,
+        "text": " even though I have not seen the question"
+    },
+    {
+        "start": 385.96,
+        "end": 386.96,
+        "text": " I can tell you"
+    },
+    {
+        "start": 386.96,
+        "end": 389.96,
+        "text": " 1,10,000, 1,20,000, 1,30,000"
+    },
+    {
+        "start": 389.96,
+        "end": 390.96,
+        "text": " what will be the next"
+    },
+    {
+        "start": 390.96,
+        "end": 391.96,
+        "text": " have you ever seen this exact pattern"
+    },
+    {
+        "start": 391.96,
+        "end": 392.96,
+        "text": " exact number"
+    },
+    {
+        "start": 392.96,
+        "end": 394.96,
+        "text": " have you ever seen this exact question"
+    },
+    {
+        "start": 394.96,
+        "end": 395.96,
+        "text": " never"
+    },
+    {
+        "start": 395.96,
+        "end": 397.96,
+        "text": " but still you can generate the next number"
+    },
+    {
+        "start": 397.96,
+        "end": 400.96,
+        "text": " you can say that the next number will be 10,40,000"
+    },
+    {
+        "start": 400.96,
+        "end": 401.96,
+        "text": " you can say"
+    },
+    {
+        "start": 401.96,
+        "end": 404.96,
+        "text": " so we have used this principle"
+    },
+    {
+        "start": 404.96,
+        "end": 406.96,
+        "text": " to make our chat gpt"
+    },
+    {
+        "start": 406.96,
+        "end": 408.96,
+        "text": " now how did we do that"
+    },
+    {
+        "start": 408.96,
+        "end": 410.96,
+        "text": " this is also a question"
+    },
+    {
+        "start": 410.96,
+        "end": 411.96,
+        "text": " that I have understood this"
+    },
+    {
+        "start": 411.96,
+        "end": 412.96,
+        "text": " here I have used reasoning"
+    },
+    {
+        "start": 412.96,
+        "end": 414.96,
+        "text": " even though I have not seen the exact question"
+    },
+    {
+        "start": 414.96,
+        "end": 416.96,
+        "text": " but using my reasoning"
+    },
+    {
+        "start": 416.96,
+        "end": 417.96,
+        "text": " that I have seen the pattern between them"
+    },
+    {
+        "start": 417.96,
+        "end": 419.96,
+        "text": " because I have solved this pattern type problem"
+    },
+    {
+        "start": 419.96,
+        "end": 421.96,
+        "text": " so I have given the answer"
+    },
+    {
+        "start": 421.96,
+        "end": 422.96,
+        "text": " so see"
+    },
+    {
+        "start": 422.96,
+        "end": 424.96,
+        "text": " the model of our chat gpt"
+    },
+    {
+        "start": 424.96,
+        "end": 426.96,
+        "text": " if I call it chat gpt"
+    },
+    {
+        "start": 430.96,
+        "end": 433.96,
+        "text": " so if I have trained it on something"
+    },
+    {
+        "start": 433.96,
+        "end": 436.96,
+        "text": " it can give me any answer behind it"
+    },
+    {
+        "start": 436.96,
+        "end": 439.96,
+        "text": " suppose I have trained it on stock market"
+    },
+    {
+        "start": 439.96,
+        "end": 443.96,
+        "text": " so if you ask any question related to stock market"
+    },
+    {
+        "start": 443.96,
+        "end": 446.96,
+        "text": " then it can give the answer"
+    },
+    {
+        "start": 446.96,
+        "end": 448.96,
+        "text": " because it is being trained on it"
+    },
+    {
+        "start": 448.96,
+        "end": 449.96,
+        "text": " like we are"
+    },
+    {
+        "start": 449.96,
+        "end": 450.96,
+        "text": " I am a human"
+    },
+    {
+        "start": 450.96,
+        "end": 452.96,
+        "text": " if I have read 500 books"
+    },
+    {
+        "start": 452.96,
+        "end": 453.96,
+        "text": " 500 books"
+    },
+    {
+        "start": 453.96,
+        "end": 454.96,
+        "text": " related to stock market"
+    },
+    {
+        "start": 454.96,
+        "end": 456.96,
+        "text": " now if I ask you any question"
+    },
+    {
+        "start": 456.96,
+        "end": 457.96,
+        "text": " related to stock market"
+    },
+    {
+        "start": 457.96,
+        "end": 458.96,
+        "text": " you can give the answer"
+    },
+    {
+        "start": 458.96,
+        "end": 459.96,
+        "text": " you can give"
+    },
+    {
+        "start": 459.96,
+        "end": 460.96,
+        "text": " yes"
+    },
+    {
+        "start": 460.96,
+        "end": 461.96,
+        "text": " you can make your answer"
+    },
+    {
+        "start": 461.96,
+        "end": 462.96,
+        "text": " same is being done"
+    },
+    {
+        "start": 462.96,
+        "end": 463.96,
+        "text": " that first we"
+    },
+    {
+        "start": 463.96,
+        "end": 465.96,
+        "text": " we train our model"
+    },
+    {
+        "start": 465.96,
+        "end": 467.96,
+        "text": " that you train on this data"
+    },
+    {
+        "start": 467.96,
+        "end": 468.96,
+        "text": " and once it is trained"
+    },
+    {
+        "start": 468.96,
+        "end": 471.96,
+        "text": " if I ask you any question related to it"
+    },
+    {
+        "start": 471.96,
+        "end": 473.96,
+        "text": " then it can give the answer"
+    },
+    {
+        "start": 473.96,
+        "end": 475.96,
+        "text": " now how is it working"
+    },
+    {
+        "start": 475.96,
+        "end": 476.96,
+        "text": " we try to understand that"
+    },
+    {
+        "start": 476.96,
+        "end": 477.96,
+        "text": " like"
+    },
+    {
+        "start": 477.96,
+        "end": 479.96,
+        "text": " I asked a question here"
+    },
+    {
+        "start": 479.96,
+        "end": 481.96,
+        "text": " hi"
+    },
+    {
+        "start": 481.96,
+        "end": 483.96,
+        "text": " how are you"
+    },
+    {
+        "start": 483.96,
+        "end": 484.96,
+        "text": " ok"
+    },
+    {
+        "start": 484.96,
+        "end": 485.96,
+        "text": " so it will say"
+    },
+    {
+        "start": 485.96,
+        "end": 486.96,
+        "text": " I am fine"
+    },
+    {
+        "start": 486.96,
+        "end": 488.96,
+        "text": " so how does it generate the answer"
+    },
+    {
+        "start": 488.96,
+        "end": 490.96,
+        "text": " we try to understand it once"
+    },
+    {
+        "start": 490.96,
+        "end": 492.96,
+        "text": " how does it generate the answer"
+    },
+    {
+        "start": 492.96,
+        "end": 493.96,
+        "text": " so you gave in input"
+    },
+    {
+        "start": 493.96,
+        "end": 494.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 494.96,
+        "end": 495.96,
+        "text": " yes"
+    },
+    {
+        "start": 495.96,
+        "end": 497.96,
+        "text": " so it holds the whole question"
+    },
+    {
+        "start": 497.96,
+        "end": 498.96,
+        "text": " and"
+    },
+    {
+        "start": 498.96,
+        "end": 499.96,
+        "text": " it will see"
+    },
+    {
+        "start": 499.96,
+        "end": 500.96,
+        "text": " you gave the input"
+    },
+    {
+        "start": 500.96,
+        "end": 503.96,
+        "text": " chat gpt is some piece of code"
+    },
+    {
+        "start": 503.96,
+        "end": 504.96,
+        "text": " like our code"
+    },
+    {
+        "start": 504.96,
+        "end": 506.96,
+        "text": " if I want to get 3 factorial"
+    },
+    {
+        "start": 506.96,
+        "end": 507.96,
+        "text": " so I can write code"
+    },
+    {
+        "start": 507.96,
+        "end": 508.96,
+        "text": " it is same"
+    },
+    {
+        "start": 508.96,
+        "end": 509.96,
+        "text": " you gave input from here"
+    },
+    {
+        "start": 509.96,
+        "end": 510.96,
+        "text": " it will generate the output from here"
+    },
+    {
+        "start": 510.96,
+        "end": 511.96,
+        "text": " so we make it little smaller"
+    },
+    {
+        "start": 511.96,
+        "end": 512.96,
+        "text": " so that we can see"
+    },
+    {
+        "start": 512.96,
+        "end": 513.96,
+        "text": " so how will it generate the output"
+    },
+    {
+        "start": 513.96,
+        "end": 514.96,
+        "text": " suppose it has to generate"
+    },
+    {
+        "start": 514.96,
+        "end": 515.96,
+        "text": " hi how are you answer"
+    },
+    {
+        "start": 515.96,
+        "end": 517.96,
+        "text": " that I am fine"
+    },
+    {
+        "start": 517.96,
+        "end": 518.96,
+        "text": " ok"
+    },
+    {
+        "start": 518.96,
+        "end": 519.96,
+        "text": " so how does it do"
+    },
+    {
+        "start": 519.96,
+        "end": 520.96,
+        "text": " so you sent hi how are you"
+    },
+    {
+        "start": 520.96,
+        "end": 522.96,
+        "text": " so it will hold the whole answer"
+    },
+    {
+        "start": 522.96,
+        "end": 523.96,
+        "text": " and in it"
+    },
+    {
+        "start": 523.96,
+        "end": 525.96,
+        "text": " it will try to predict the next word"
+    },
+    {
+        "start": 525.96,
+        "end": 526.96,
+        "text": " who"
+    },
+    {
+        "start": 526.96,
+        "end": 527.96,
+        "text": " next word"
+    },
+    {
+        "start": 527.96,
+        "end": 528.96,
+        "text": " so what is next word"
+    },
+    {
+        "start": 528.96,
+        "end": 529.96,
+        "text": " I"
+    },
+    {
+        "start": 529.96,
+        "end": 530.96,
+        "text": " so it predicted I"
+    },
+    {
+        "start": 530.96,
+        "end": 531.96,
+        "text": " then what does it do"
+    },
+    {
+        "start": 531.96,
+        "end": 532.96,
+        "text": " it will hold the whole"
+    },
+    {
+        "start": 532.96,
+        "end": 533.96,
+        "text": " again it will put it in input"
+    },
+    {
+        "start": 533.96,
+        "end": 536.96,
+        "text": " and again it will predict the next word"
+    },
+    {
+        "start": 536.96,
+        "end": 537.96,
+        "text": " next word"
+    },
+    {
+        "start": 537.96,
+        "end": 538.96,
+        "text": " it will predict the next word"
+    },
+    {
+        "start": 538.96,
+        "end": 539.96,
+        "text": " I am"
+    },
+    {
+        "start": 539.96,
+        "end": 540.96,
+        "text": " M"
+    },
+    {
+        "start": 540.96,
+        "end": 541.96,
+        "text": " next M"
+    },
+    {
+        "start": 541.96,
+        "end": 544.96,
+        "text": " again it will hold the whole question"
+    },
+    {
+        "start": 544.96,
+        "end": 549.96,
+        "text": " and it will put it in input"
+    },
+    {
+        "start": 549.96,
+        "end": 551.96,
+        "text": " and again it will try to generate the next word"
+    },
+    {
+        "start": 551.96,
+        "end": 552.96,
+        "text": " what will be the next word"
+    },
+    {
+        "start": 552.96,
+        "end": 553.96,
+        "text": " I am fine"
+    },
+    {
+        "start": 553.96,
+        "end": 556.96,
+        "text": " and as soon as it generated all this"
+    },
+    {
+        "start": 556.96,
+        "end": 557.96,
+        "text": " that yes"
+    },
+    {
+        "start": 557.96,
+        "end": 558.96,
+        "text": " I am going to give the answer to this"
+    },
+    {
+        "start": 558.96,
+        "end": 560.96,
+        "text": " so from here it will take out your I am fine"
+    },
+    {
+        "start": 560.96,
+        "end": 562.96,
+        "text": " and it will give the output to the user"
+    },
+    {
+        "start": 562.96,
+        "end": 563.96,
+        "text": " that brother I am fine"
+    },
+    {
+        "start": 563.96,
+        "end": 564.96,
+        "text": " you asked this question"
+    },
+    {
+        "start": 564.96,
+        "end": 565.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 565.96,
+        "end": 566.96,
+        "text": " so how did it do"
+    },
+    {
+        "start": 566.96,
+        "end": 567.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 567.96,
+        "end": 568.96,
+        "text": " it takes the whole input"
+    },
+    {
+        "start": 568.96,
+        "end": 569.96,
+        "text": " and what does this simple do"
+    },
+    {
+        "start": 569.96,
+        "end": 570.96,
+        "text": " what will be the next word"
+    },
+    {
+        "start": 570.96,
+        "end": 571.96,
+        "text": " it will generate that"
+    },
+    {
+        "start": 571.96,
+        "end": 572.96,
+        "text": " again it will hold the string"
+    },
+    {
+        "start": 572.96,
+        "end": 573.96,
+        "text": " and what will be the next word"
+    },
+    {
+        "start": 573.96,
+        "end": 574.96,
+        "text": " it will try to generate that"
+    },
+    {
+        "start": 574.96,
+        "end": 575.96,
+        "text": " like M"
+    },
+    {
+        "start": 575.96,
+        "end": 577.96,
+        "text": " again it put the whole string in input"
+    },
+    {
+        "start": 577.96,
+        "end": 579.96,
+        "text": " now it will try to generate the next word"
+    },
+    {
+        "start": 579.96,
+        "end": 580.96,
+        "text": " which is fine"
+    },
+    {
+        "start": 580.96,
+        "end": 581.96,
+        "text": " now once it generated everything"
+    },
+    {
+        "start": 581.96,
+        "end": 582.96,
+        "text": " so in the final result"
+    },
+    {
+        "start": 582.96,
+        "end": 583.96,
+        "text": " it will give you I am fine"
+    },
+    {
+        "start": 583.96,
+        "end": 585.96,
+        "text": " and finally it will reply to you"
+    },
+    {
+        "start": 585.96,
+        "end": 586.96,
+        "text": " so what does it do"
+    },
+    {
+        "start": 586.96,
+        "end": 589.96,
+        "text": " this simple is predicting your next word"
+    },
+    {
+        "start": 589.96,
+        "end": 590.96,
+        "text": " nothing else is doing"
+    },
+    {
+        "start": 590.96,
+        "end": 592.96,
+        "text": " that what is going to be your next word"
+    },
+    {
+        "start": 592.96,
+        "end": 593.96,
+        "text": " just doing like this"
+    },
+    {
+        "start": 593.96,
+        "end": 594.96,
+        "text": " like we were here"
+    },
+    {
+        "start": 594.96,
+        "end": 595.96,
+        "text": " we were seeing the pattern here"
+    },
+    {
+        "start": 595.96,
+        "end": 596.96,
+        "text": " that if I tell you"
+    },
+    {
+        "start": 596.96,
+        "end": 598.96,
+        "text": " what will be the next 5 numbers"
+    },
+    {
+        "start": 598.96,
+        "end": 599.96,
+        "text": " so what will it do"
+    },
+    {
+        "start": 599.96,
+        "end": 601.96,
+        "text": " 10,000, 11,000, 12,000, 13,000, 14,000, 15,000"
+    },
+    {
+        "start": 601.96,
+        "end": 602.96,
+        "text": " so you know what will be the next number"
+    },
+    {
+        "start": 602.96,
+        "end": 603.96,
+        "text": " it will be 16,000"
+    },
+    {
+        "start": 603.96,
+        "end": 604.96,
+        "text": " what will be the next number"
+    },
+    {
+        "start": 604.96,
+        "end": 605.96,
+        "text": " it will be 17,000"
+    },
+    {
+        "start": 605.96,
+        "end": 606.96,
+        "text": " so at one time"
+    },
+    {
+        "start": 606.96,
+        "end": 608.96,
+        "text": " you are predicting the next number"
+    },
+    {
+        "start": 608.96,
+        "end": 609.96,
+        "text": " so it is doing the same here"
+    },
+    {
+        "start": 609.96,
+        "end": 612.96,
+        "text": " that it is trying to predict the next word"
+    },
+    {
+        "start": 612.96,
+        "end": 613.96,
+        "text": " simply"
+    },
+    {
+        "start": 613.96,
+        "end": 615.96,
+        "text": " making sense till here"
+    },
+    {
+        "start": 615.96,
+        "end": 616.96,
+        "text": " yes"
+    },
+    {
+        "start": 616.96,
+        "end": 617.96,
+        "text": " now you are thinking"
+    },
+    {
+        "start": 617.96,
+        "end": 618.96,
+        "text": " how is it doing like this"
+    },
+    {
+        "start": 618.96,
+        "end": 620.96,
+        "text": " how is it able to predict the next word"
+    },
+    {
+        "start": 620.96,
+        "end": 621.96,
+        "text": " so here"
+    },
+    {
+        "start": 621.96,
+        "end": 623.96,
+        "text": " we use tokenization"
+    },
+    {
+        "start": 623.96,
+        "end": 624.96,
+        "text": " whose"
+    },
+    {
+        "start": 624.96,
+        "end": 625.96,
+        "text": " tokenization"
+    },
+    {
+        "start": 625.96,
+        "end": 626.96,
+        "text": " like I say here"
+    },
+    {
+        "start": 626.96,
+        "end": 628.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 628.96,
+        "end": 629.96,
+        "text": " now what is tokenization"
+    },
+    {
+        "start": 629.96,
+        "end": 630.96,
+        "text": " many kids are saying"
+    },
+    {
+        "start": 630.96,
+        "end": 632.96,
+        "text": " this is a very technical term"
+    },
+    {
+        "start": 632.96,
+        "end": 634.96,
+        "text": " what is tokenization"
+    },
+    {
+        "start": 634.96,
+        "end": 636.96,
+        "text": " my friend"
+    },
+    {
+        "start": 636.96,
+        "end": 637.96,
+        "text": " nothing"
+    },
+    {
+        "start": 637.96,
+        "end": 638.96,
+        "text": " we all know"
+    },
+    {
+        "start": 638.96,
+        "end": 640.96,
+        "text": " that our computer"
+    },
+    {
+        "start": 640.96,
+        "end": 642.96,
+        "text": " always understands the number"
+    },
+    {
+        "start": 642.96,
+        "end": 644.96,
+        "text": " it does not understand the meaning of these words"
+    },
+    {
+        "start": 644.96,
+        "end": 646.96,
+        "text": " what is the meaning of hi how are you"
+    },
+    {
+        "start": 646.96,
+        "end": 647.96,
+        "text": " it does not know anything"
+    },
+    {
+        "start": 647.96,
+        "end": 648.96,
+        "text": " so what does it do"
+    },
+    {
+        "start": 648.96,
+        "end": 649.96,
+        "text": " it starts making a token of this"
+    },
+    {
+        "start": 649.96,
+        "end": 652.96,
+        "text": " like it made a token of this hi"
+    },
+    {
+        "start": 652.96,
+        "end": 653.96,
+        "text": " then"
+    },
+    {
+        "start": 653.96,
+        "end": 654.96,
+        "text": " what did it do"
+    },
+    {
+        "start": 654.96,
+        "end": 656.96,
+        "text": " it made a token of this how"
+    },
+    {
+        "start": 656.96,
+        "end": 657.96,
+        "text": " why token"
+    },
+    {
+        "start": 657.96,
+        "end": 658.96,
+        "text": " I will explain you"
+    },
+    {
+        "start": 658.96,
+        "end": 659.96,
+        "text": " no need to worry"
+    },
+    {
+        "start": 659.96,
+        "end": 661.96,
+        "text": " so let's say it made a token of this"
+    },
+    {
+        "start": 661.96,
+        "end": 662.96,
+        "text": " then"
+    },
+    {
+        "start": 662.96,
+        "end": 663.96,
+        "text": " it caught the next one"
+    },
+    {
+        "start": 663.96,
+        "end": 665.96,
+        "text": " it made a token of this r"
+    },
+    {
+        "start": 665.96,
+        "end": 668.96,
+        "text": " and it made a token of this u"
+    },
+    {
+        "start": 668.96,
+        "end": 670.96,
+        "text": " now how is it making this token"
+    },
+    {
+        "start": 670.96,
+        "end": 671.96,
+        "text": " on which basis"
+    },
+    {
+        "start": 671.96,
+        "end": 673.96,
+        "text": " this is the tokenization process"
+    },
+    {
+        "start": 673.96,
+        "end": 674.96,
+        "text": " this is different from chatgp"
+    },
+    {
+        "start": 674.96,
+        "end": 675.96,
+        "text": " this is different from deepseek"
+    },
+    {
+        "start": 675.96,
+        "end": 677.96,
+        "text": " this tokenization process of every model is different"
+    },
+    {
+        "start": 677.96,
+        "end": 679.96,
+        "text": " so here we have tokenization"
+    },
+    {
+        "start": 679.96,
+        "end": 680.96,
+        "text": " an app"
+    },
+    {
+        "start": 680.96,
+        "end": 681.96,
+        "text": " we can find out from there"
+    },
+    {
+        "start": 681.96,
+        "end": 683.96,
+        "text": " like this is tokenizervarsal.app"
+    },
+    {
+        "start": 683.96,
+        "end": 685.96,
+        "text": " you can come and see"
+    },
+    {
+        "start": 685.96,
+        "end": 687.96,
+        "text": " like I ask someone here"
+    },
+    {
+        "start": 687.96,
+        "end": 690.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 690.96,
+        "end": 691.96,
+        "text": " so you can see"
+    },
+    {
+        "start": 691.96,
+        "end": 692.96,
+        "text": " that corresponding to this"
+    },
+    {
+        "start": 692.96,
+        "end": 693.96,
+        "text": " it generated this token"
+    },
+    {
+        "start": 693.96,
+        "end": 694.96,
+        "text": " and for whom"
+    },
+    {
+        "start": 694.96,
+        "end": 695.96,
+        "text": " for gpt4"
+    },
+    {
+        "start": 695.96,
+        "end": 696.96,
+        "text": " for every model like this"
+    },
+    {
+        "start": 696.96,
+        "end": 697.96,
+        "text": " they have given here"
+    },
+    {
+        "start": 697.96,
+        "end": 699.96,
+        "text": " that how it creates the token"
+    },
+    {
+        "start": 699.96,
+        "end": 700.96,
+        "text": " so token does not mean anything"
+    },
+    {
+        "start": 700.96,
+        "end": 701.96,
+        "text": " like hi"
+    },
+    {
+        "start": 701.96,
+        "end": 703.96,
+        "text": " so it made a token of this"
+    },
+    {
+        "start": 703.96,
+        "end": 704.96,
+        "text": " made a token of how"
+    },
+    {
+        "start": 704.96,
+        "end": 705.96,
+        "text": " made a token of r"
+    },
+    {
+        "start": 705.96,
+        "end": 706.96,
+        "text": " made a token of u"
+    },
+    {
+        "start": 706.96,
+        "end": 707.96,
+        "text": " corresponding to every"
+    },
+    {
+        "start": 707.96,
+        "end": 708.96,
+        "text": " it made a token"
+    },
+    {
+        "start": 708.96,
+        "end": 709.96,
+        "text": " ok"
+    },
+    {
+        "start": 709.96,
+        "end": 710.96,
+        "text": " now what is this number"
+    },
+    {
+        "start": 710.96,
+        "end": 711.96,
+        "text": " I am not able to understand"
+    },
+    {
+        "start": 711.96,
+        "end": 712.96,
+        "text": " so what does it do"
+    },
+    {
+        "start": 714.96,
+        "end": 716.96,
+        "text": " that when it made a token"
+    },
+    {
+        "start": 716.96,
+        "end": 717.96,
+        "text": " in tokenization process"
+    },
+    {
+        "start": 717.96,
+        "end": 719.96,
+        "text": " that hi how are you"
+    },
+    {
+        "start": 719.96,
+        "end": 720.96,
+        "text": " I said this model to model"
+    },
+    {
+        "start": 720.96,
+        "end": 721.96,
+        "text": " can be depend"
+    },
+    {
+        "start": 721.96,
+        "end": 722.96,
+        "text": " some model can do like this"
+    },
+    {
+        "start": 722.96,
+        "end": 724.96,
+        "text": " that only make a token of h"
+    },
+    {
+        "start": 724.96,
+        "end": 725.96,
+        "text": " make a token of i"
+    },
+    {
+        "start": 725.96,
+        "end": 726.96,
+        "text": " so the model we are using now"
+    },
+    {
+        "start": 726.96,
+        "end": 728.96,
+        "text": " in that we are making a token of hi"
+    },
+    {
+        "start": 728.96,
+        "end": 729.96,
+        "text": " making a token of how"
+    },
+    {
+        "start": 729.96,
+        "end": 730.96,
+        "text": " making a token of r"
+    },
+    {
+        "start": 730.96,
+        "end": 732.96,
+        "text": " making a token of u"
+    },
+    {
+        "start": 732.96,
+        "end": 733.96,
+        "text": " what is the benefit of making a token"
+    },
+    {
+        "start": 733.96,
+        "end": 734.96,
+        "text": " that its cross bonding"
+    },
+    {
+        "start": 734.96,
+        "end": 735.96,
+        "text": " its high cross bonding"
+    },
+    {
+        "start": 735.96,
+        "end": 737.96,
+        "text": " it will generate a number"
+    },
+    {
+        "start": 737.96,
+        "end": 738.96,
+        "text": " ok"
+    },
+    {
+        "start": 738.96,
+        "end": 739.96,
+        "text": " which is prebuilt from us"
+    },
+    {
+        "start": 739.96,
+        "end": 740.96,
+        "text": " that hi cross bonding"
+    },
+    {
+        "start": 740.96,
+        "end": 742.96,
+        "text": " will be this token number"
+    },
+    {
+        "start": 742.96,
+        "end": 743.96,
+        "text": " so assume"
+    },
+    {
+        "start": 743.96,
+        "end": 745.96,
+        "text": " here it has stored"
+    },
+    {
+        "start": 745.96,
+        "end": 747.96,
+        "text": " that hi cross bonding number"
+    },
+    {
+        "start": 747.96,
+        "end": 749.96,
+        "text": " is 36"
+    },
+    {
+        "start": 749.96,
+        "end": 751.96,
+        "text": " how cross bonding number"
+    },
+    {
+        "start": 751.96,
+        "end": 755.96,
+        "text": " is 29"
+    },
+    {
+        "start": 755.96,
+        "end": 756.96,
+        "text": " similarly"
+    },
+    {
+        "start": 756.96,
+        "end": 758.96,
+        "text": " our r cross bonding"
+    },
+    {
+        "start": 758.96,
+        "end": 759.96,
+        "text": " next number is"
+    },
+    {
+        "start": 759.96,
+        "end": 762.96,
+        "text": " 1231"
+    },
+    {
+        "start": 762.96,
+        "end": 763.96,
+        "text": " and similarly"
+    },
+    {
+        "start": 763.96,
+        "end": 765.96,
+        "text": " our last number u"
+    },
+    {
+        "start": 765.96,
+        "end": 766.96,
+        "text": " its cross bonding number"
+    },
+    {
+        "start": 766.96,
+        "end": 767.96,
+        "text": " is"
+    },
+    {
+        "start": 767.96,
+        "end": 773.96,
+        "text": " 320"
+    },
+    {
+        "start": 773.96,
+        "end": 774.96,
+        "text": " I have taken random number"
+    },
+    {
+        "start": 774.96,
+        "end": 775.96,
+        "text": " this is applicable to all models"
+    },
+    {
+        "start": 775.96,
+        "end": 776.96,
+        "text": " it depends on chadgbd"
+    },
+    {
+        "start": 776.96,
+        "end": 777.96,
+        "text": " and deepseeker"
+    },
+    {
+        "start": 777.96,
+        "end": 778.96,
+        "text": " that hi cross bonding"
+    },
+    {
+        "start": 778.96,
+        "end": 779.96,
+        "text": " allocated a number"
+    },
+    {
+        "start": 779.96,
+        "end": 780.96,
+        "text": " how cross bonding"
+    },
+    {
+        "start": 780.96,
+        "end": 781.96,
+        "text": " allocated a number"
+    },
+    {
+        "start": 781.96,
+        "end": 782.96,
+        "text": " r cross bonding"
+    },
+    {
+        "start": 782.96,
+        "end": 783.96,
+        "text": " allocated a number"
+    },
+    {
+        "start": 783.96,
+        "end": 784.96,
+        "text": " u cross bonding"
+    },
+    {
+        "start": 784.96,
+        "end": 785.96,
+        "text": " allocated a number"
+    },
+    {
+        "start": 785.96,
+        "end": 786.96,
+        "text": " now what it will do"
+    },
+    {
+        "start": 786.96,
+        "end": 787.96,
+        "text": " for this"
+    },
+    {
+        "start": 787.96,
+        "end": 788.96,
+        "text": " things will be easy"
+    },
+    {
+        "start": 788.96,
+        "end": 789.96,
+        "text": " because it knows"
+    },
+    {
+        "start": 789.96,
+        "end": 790.96,
+        "text": " what it has to do"
+    },
+    {
+        "start": 790.96,
+        "end": 791.96,
+        "text": " it saw 36"
+    },
+    {
+        "start": 791.96,
+        "end": 793.96,
+        "text": " 29"
+    },
+    {
+        "start": 793.96,
+        "end": 795.96,
+        "text": " 1231"
+    },
+    {
+        "start": 795.96,
+        "end": 797.96,
+        "text": " and 320"
+    },
+    {
+        "start": 797.96,
+        "end": 798.96,
+        "text": " now you will understand"
+    },
+    {
+        "start": 798.96,
+        "end": 799.96,
+        "text": " why it has tokenized"
+    },
+    {
+        "start": 799.96,
+        "end": 800.96,
+        "text": " now what it will do"
+    },
+    {
+        "start": 800.96,
+        "end": 801.96,
+        "text": " it will give this number"
+    },
+    {
+        "start": 801.96,
+        "end": 803.96,
+        "text": " to our chadgbd model"
+    },
+    {
+        "start": 803.96,
+        "end": 805.96,
+        "text": " this number goes to chadgbd"
+    },
+    {
+        "start": 805.96,
+        "end": 806.96,
+        "text": " this number"
+    },
+    {
+        "start": 806.96,
+        "end": 807.96,
+        "text": " now"
+    },
+    {
+        "start": 807.96,
+        "end": 808.96,
+        "text": " what is chadgbd's work"
+    },
+    {
+        "start": 808.96,
+        "end": 809.96,
+        "text": " it tries to find pattern"
+    },
+    {
+        "start": 809.96,
+        "end": 811.96,
+        "text": " on this number"
+    },
+    {
+        "start": 811.96,
+        "end": 812.96,
+        "text": " that this number is this number"
+    },
+    {
+        "start": 812.96,
+        "end": 813.96,
+        "text": " this number is this number"
+    },
+    {
+        "start": 813.96,
+        "end": 814.96,
+        "text": " so it finds pattern"
+    },
+    {
+        "start": 814.96,
+        "end": 815.96,
+        "text": " on its cross bonding"
+    },
+    {
+        "start": 815.96,
+        "end": 816.96,
+        "text": " and generates"
+    },
+    {
+        "start": 816.96,
+        "end": 818.96,
+        "text": " next number"
+    },
+    {
+        "start": 818.96,
+        "end": 819.96,
+        "text": " yes my friend"
+    },
+    {
+        "start": 819.96,
+        "end": 820.96,
+        "text": " what it will do"
+    },
+    {
+        "start": 820.96,
+        "end": 821.96,
+        "text": " it will find pattern"
+    },
+    {
+        "start": 821.96,
+        "end": 822.96,
+        "text": " between them"
+    },
+    {
+        "start": 822.96,
+        "end": 823.96,
+        "text": " chadgbd"
+    },
+    {
+        "start": 823.96,
+        "end": 824.96,
+        "text": " and it is trained on this"
+    },
+    {
+        "start": 824.96,
+        "end": 825.96,
+        "text": " now we will understand"
+    },
+    {
+        "start": 825.96,
+        "end": 826.96,
+        "text": " how chadgbd is"
+    },
+    {
+        "start": 826.96,
+        "end": 827.96,
+        "text": " finding next number"
+    },
+    {
+        "start": 827.96,
+        "end": 828.96,
+        "text": " like we are human"
+    },
+    {
+        "start": 828.96,
+        "end": 829.96,
+        "text": " we did some analysis"
+    },
+    {
+        "start": 829.96,
+        "end": 830.96,
+        "text": " like 10,000, 11,000, 12,000, 13,000, 14,000"
+    },
+    {
+        "start": 830.96,
+        "end": 831.96,
+        "text": " we saw"
+    },
+    {
+        "start": 831.96,
+        "end": 832.96,
+        "text": " there is difference of 1000,000"
+    },
+    {
+        "start": 832.96,
+        "end": 833.96,
+        "text": " so we predicted"
+    },
+    {
+        "start": 833.96,
+        "end": 834.96,
+        "text": " next number"
+    },
+    {
+        "start": 834.96,
+        "end": 835.96,
+        "text": " so similarly"
+    },
+    {
+        "start": 835.96,
+        "end": 836.96,
+        "text": " this model is trained on it"
+    },
+    {
+        "start": 836.96,
+        "end": 837.96,
+        "text": " that it will be able"
+    },
+    {
+        "start": 837.96,
+        "end": 838.96,
+        "text": " to predict next number"
+    },
+    {
+        "start": 838.96,
+        "end": 839.96,
+        "text": " that it will see this number"
+    },
+    {
+        "start": 839.96,
+        "end": 840.96,
+        "text": " so now it will predict"
+    },
+    {
+        "start": 840.96,
+        "end": 841.96,
+        "text": " next number"
+    },
+    {
+        "start": 841.96,
+        "end": 842.96,
+        "text": " so assume"
+    },
+    {
+        "start": 842.96,
+        "end": 843.96,
+        "text": " it has predicted"
+    },
+    {
+        "start": 843.96,
+        "end": 844.96,
+        "text": " next number"
+    },
+    {
+        "start": 844.96,
+        "end": 845.96,
+        "text": " let me copy it"
+    },
+    {
+        "start": 845.96,
+        "end": 846.96,
+        "text": " that was"
+    },
+    {
+        "start": 846.96,
+        "end": 847.96,
+        "text": " 230"
+    },
+    {
+        "start": 847.96,
+        "end": 848.96,
+        "text": " ok"
+    },
+    {
+        "start": 848.96,
+        "end": 849.96,
+        "text": " yes"
+    },
+    {
+        "start": 849.96,
+        "end": 850.96,
+        "text": " so 230"
+    },
+    {
+        "start": 850.96,
+        "end": 851.96,
+        "text": " means"
+    },
+    {
+        "start": 851.96,
+        "end": 852.96,
+        "text": " it is"
+    },
+    {
+        "start": 852.96,
+        "end": 853.96,
+        "text": " ok"
+    },
+    {
+        "start": 853.96,
+        "end": 854.96,
+        "text": " again"
+    },
+    {
+        "start": 854.96,
+        "end": 855.96,
+        "text": " what it did"
+    },
+    {
+        "start": 855.96,
+        "end": 856.96,
+        "text": " it gave it"
+    },
+    {
+        "start": 856.96,
+        "end": 857.96,
+        "text": " in input again"
+    },
+    {
+        "start": 857.96,
+        "end": 858.96,
+        "text": " yes"
+    },
+    {
+        "start": 858.96,
+        "end": 859.96,
+        "text": " now it will say"
+    },
+    {
+        "start": 859.96,
+        "end": 860.96,
+        "text": " predict next number"
+    },
+    {
+        "start": 860.96,
+        "end": 861.96,
+        "text": " it is telling chadgbd"
+    },
+    {
+        "start": 861.96,
+        "end": 862.96,
+        "text": " to predict next number"
+    },
+    {
+        "start": 862.96,
+        "end": 863.96,
+        "text": " so chadgbd will"
+    },
+    {
+        "start": 863.96,
+        "end": 864.96,
+        "text": " hold it"
+    },
+    {
+        "start": 864.96,
+        "end": 865.96,
+        "text": " and will try to"
+    },
+    {
+        "start": 865.96,
+        "end": 866.96,
+        "text": " predict next number"
+    },
+    {
+        "start": 866.96,
+        "end": 867.96,
+        "text": " for you"
+    },
+    {
+        "start": 867.96,
+        "end": 868.96,
+        "text": " so next number"
+    },
+    {
+        "start": 868.96,
+        "end": 869.96,
+        "text": " which it predicted"
+    },
+    {
+        "start": 869.96,
+        "end": 870.96,
+        "text": " so assume"
+    },
+    {
+        "start": 870.96,
+        "end": 871.96,
+        "text": " it was this"
+    },
+    {
+        "start": 871.96,
+        "end": 872.96,
+        "text": " it saw this number"
+    },
+    {
+        "start": 872.96,
+        "end": 873.96,
+        "text": " it saw 230"
+    },
+    {
+        "start": 873.96,
+        "end": 874.96,
+        "text": " so it assumed"
+    },
+    {
+        "start": 874.96,
+        "end": 875.96,
+        "text": " 78"
+    },
+    {
+        "start": 875.96,
+        "end": 876.96,
+        "text": " means it is"
+    },
+    {
+        "start": 876.96,
+        "end": 877.96,
+        "text": " finding pattern"
+    },
+    {
+        "start": 877.96,
+        "end": 878.96,
+        "text": " between them"
+    },
+    {
+        "start": 878.96,
+        "end": 879.96,
+        "text": " we are"
+    },
+    {
+        "start": 879.96,
+        "end": 880.96,
+        "text": " difficult"
+    },
+    {
+        "start": 880.96,
+        "end": 881.96,
+        "text": " that what will be"
+    },
+    {
+        "start": 881.96,
+        "end": 882.96,
+        "text": " the answer"
+    },
+    {
+        "start": 882.96,
+        "end": 883.96,
+        "text": " but chadgbd can"
+    },
+    {
+        "start": 883.96,
+        "end": 884.96,
+        "text": " predict it"
+    },
+    {
+        "start": 884.96,
+        "end": 885.96,
+        "text": " now it saw this"
+    },
+    {
+        "start": 885.96,
+        "end": 886.96,
+        "text": " again"
+    },
+    {
+        "start": 886.96,
+        "end": 887.96,
+        "text": " it gave it"
+    },
+    {
+        "start": 887.96,
+        "end": 888.96,
+        "text": " in input"
+    },
+    {
+        "start": 888.96,
+        "end": 889.96,
+        "text": " then it said"
+    },
+    {
+        "start": 889.96,
+        "end": 890.96,
+        "text": " try to find"
+    },
+    {
+        "start": 890.96,
+        "end": 891.96,
+        "text": " next number"
+    },
+    {
+        "start": 891.96,
+        "end": 892.96,
+        "text": " so next number"
+    },
+    {
+        "start": 892.96,
+        "end": 893.96,
+        "text": " which it predicted"
+    },
+    {
+        "start": 893.96,
+        "end": 894.96,
+        "text": " it did"
+    },
+    {
+        "start": 894.96,
+        "end": 895.96,
+        "text": " 12"
+    },
+    {
+        "start": 895.96,
+        "end": 896.96,
+        "text": " ok"
+    },
+    {
+        "start": 896.96,
+        "end": 897.96,
+        "text": " yes"
+    },
+    {
+        "start": 897.96,
+        "end": 898.96,
+        "text": " now it stopped"
+    },
+    {
+        "start": 898.96,
+        "end": 899.96,
+        "text": " here"
+    },
+    {
+        "start": 899.96,
+        "end": 900.96,
+        "text": " so the final"
+    },
+    {
+        "start": 900.96,
+        "end": 901.96,
+        "text": " answer you got"
+    },
+    {
+        "start": 901.96,
+        "end": 902.96,
+        "text": " this chadgbd"
+    },
+    {
+        "start": 902.96,
+        "end": 903.96,
+        "text": " gave you"
+    },
+    {
+        "start": 903.96,
+        "end": 904.96,
+        "text": " the answer"
+    },
+    {
+        "start": 904.96,
+        "end": 905.96,
+        "text": " where I know"
+    },
+    {
+        "start": 905.96,
+        "end": 906.96,
+        "text": " hi how are you"
+    },
+    {
+        "start": 906.96,
+        "end": 907.96,
+        "text": " now we don't know"
+    },
+    {
+        "start": 907.96,
+        "end": 908.96,
+        "text": " what is the meaning"
+    },
+    {
+        "start": 908.96,
+        "end": 909.96,
+        "text": " of 230"
+    },
+    {
+        "start": 909.96,
+        "end": 910.96,
+        "text": " what is the meaning"
+    },
+    {
+        "start": 910.96,
+        "end": 911.96,
+        "text": " of 230"
+    },
+    {
+        "start": 911.96,
+        "end": 912.96,
+        "text": " so this"
+    },
+    {
+        "start": 912.96,
+        "end": 913.96,
+        "text": " this it"
+    },
+    {
+        "start": 913.96,
+        "end": 914.96,
+        "text": " in every word"
+    },
+    {
+        "start": 914.96,
+        "end": 915.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 915.96,
+        "end": 916.96,
+        "text": " it allocated"
+    },
+    {
+        "start": 916.96,
+        "end": 917.96,
+        "text": " one number"
+    },
+    {
+        "start": 917.96,
+        "end": 918.96,
+        "text": " so in the same way"
+    },
+    {
+        "start": 918.96,
+        "end": 919.96,
+        "text": " in 230"
+    },
+    {
+        "start": 919.96,
+        "end": 920.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 920.96,
+        "end": 921.96,
+        "text": " one number"
+    },
+    {
+        "start": 921.96,
+        "end": 922.96,
+        "text": " will be allocated"
+    },
+    {
+        "start": 922.96,
+        "end": 923.96,
+        "text": " so assume"
+    },
+    {
+        "start": 923.96,
+        "end": 924.96,
+        "text": " in 230"
+    },
+    {
+        "start": 924.96,
+        "end": 925.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 925.96,
+        "end": 926.96,
+        "text": " number allocated"
+    },
+    {
+        "start": 926.96,
+        "end": 927.96,
+        "text": " means"
+    },
+    {
+        "start": 927.96,
+        "end": 928.96,
+        "text": " i"
+    },
+    {
+        "start": 928.96,
+        "end": 929.96,
+        "text": " what is it"
+    },
+    {
+        "start": 929.96,
+        "end": 930.96,
+        "text": " means i"
+    },
+    {
+        "start": 930.96,
+        "end": 931.96,
+        "text": " same"
+    },
+    {
+        "start": 931.96,
+        "end": 932.96,
+        "text": " in 78"
+    },
+    {
+        "start": 932.96,
+        "end": 933.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 933.96,
+        "end": 934.96,
+        "text": " number"
+    },
+    {
+        "start": 934.96,
+        "end": 935.96,
+        "text": " means m"
+    },
+    {
+        "start": 935.96,
+        "end": 936.96,
+        "text": " and 12"
+    },
+    {
+        "start": 936.96,
+        "end": 937.96,
+        "text": " means"
+    },
+    {
+        "start": 937.96,
+        "end": 938.96,
+        "text": " fine"
+    },
+    {
+        "start": 938.96,
+        "end": 939.96,
+        "text": " like this"
+    },
+    {
+        "start": 939.96,
+        "end": 940.96,
+        "text": " so if I tell you"
+    },
+    {
+        "start": 940.96,
+        "end": 941.96,
+        "text": " in today's table"
+    },
+    {
+        "start": 941.96,
+        "end": 942.96,
+        "text": " today's table"
+    },
+    {
+        "start": 942.96,
+        "end": 943.96,
+        "text": " in today's table"
+    },
+    {
+        "start": 943.96,
+        "end": 944.96,
+        "text": " it is like"
+    },
+    {
+        "start": 944.96,
+        "end": 945.96,
+        "text": " that every"
+    },
+    {
+        "start": 945.96,
+        "end": 946.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 946.96,
+        "end": 947.96,
+        "text": " number of"
+    },
+    {
+        "start": 947.96,
+        "end": 948.96,
+        "text": " character"
+    },
+    {
+        "start": 948.96,
+        "end": 949.96,
+        "text": " every"
+    },
+    {
+        "start": 949.96,
+        "end": 950.96,
+        "text": " open"
+    },
+    {
+        "start": 950.96,
+        "end": 951.96,
+        "text": " yes"
+    },
+    {
+        "start": 951.96,
+        "end": 952.96,
+        "text": " like here"
+    },
+    {
+        "start": 952.96,
+        "end": 953.96,
+        "text": " in today's table"
+    },
+    {
+        "start": 953.96,
+        "end": 954.96,
+        "text": " so we know"
+    },
+    {
+        "start": 954.96,
+        "end": 955.96,
+        "text": " that corresponding"
+    },
+    {
+        "start": 955.96,
+        "end": 956.96,
+        "text": " number of"
+    },
+    {
+        "start": 956.96,
+        "end": 957.96,
+        "text": " every number"
+    },
+    {
+        "start": 957.96,
+        "end": 958.96,
+        "text": " like 0"
+    },
+    {
+        "start": 958.96,
+        "end": 959.96,
+        "text": " like we see"
+    },
+    {
+        "start": 959.96,
+        "end": 960.96,
+        "text": " see our character"
+    },
+    {
+        "start": 960.96,
+        "end": 961.96,
+        "text": " like abcd"
+    },
+    {
+        "start": 961.96,
+        "end": 962.96,
+        "text": " if I see here"
+    },
+    {
+        "start": 962.96,
+        "end": 963.96,
+        "text": " where is abcd"
+    },
+    {
+        "start": 963.96,
+        "end": 964.96,
+        "text": " here it is"
+    },
+    {
+        "start": 964.96,
+        "end": 965.96,
+        "text": " here"
+    },
+    {
+        "start": 965.96,
+        "end": 966.96,
+        "text": " that corresponding"
+    },
+    {
+        "start": 966.96,
+        "end": 967.96,
+        "text": " number"
+    },
+    {
+        "start": 967.96,
+        "end": 968.96,
+        "text": " of each"
+    },
+    {
+        "start": 968.96,
+        "end": 969.96,
+        "text": " number"
+    },
+    {
+        "start": 969.96,
+        "end": 970.96,
+        "text": " is 65"
+    },
+    {
+        "start": 970.96,
+        "end": 971.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 971.96,
+        "end": 972.96,
+        "text": " number of"
+    },
+    {
+        "start": 972.96,
+        "end": 973.96,
+        "text": " b is 66"
+    },
+    {
+        "start": 973.96,
+        "end": 974.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 974.96,
+        "end": 975.96,
+        "text": " number of"
+    },
+    {
+        "start": 975.96,
+        "end": 976.96,
+        "text": " c is 67"
+    },
+    {
+        "start": 976.96,
+        "end": 977.96,
+        "text": " corresponding"
+    },
+    {
+        "start": 977.96,
+        "end": 978.96,
+        "text": " number of"
+    },
+    {
+        "start": 978.96,
+        "end": 979.96,
+        "text": " d is 68"
+    },
+    {
+        "start": 979.96,
+        "end": 980.96,
+        "text": " because computer"
+    },
+    {
+        "start": 980.96,
+        "end": 981.96,
+        "text": " understands numbers"
+    },
+    {
+        "start": 981.96,
+        "end": 982.96,
+        "text": " so same"
+    },
+    {
+        "start": 982.96,
+        "end": 983.96,
+        "text": " tokenizer has done"
+    },
+    {
+        "start": 983.96,
+        "end": 984.96,
+        "text": " that he has"
+    },
+    {
+        "start": 984.96,
+        "end": 985.96,
+        "text": " assigned a"
+    },
+    {
+        "start": 985.96,
+        "end": 986.96,
+        "text": " token to"
+    },
+    {
+        "start": 986.96,
+        "end": 987.96,
+        "text": " every word"
+    },
+    {
+        "start": 987.96,
+        "end": 988.96,
+        "text": " he has assigned"
+    },
+    {
+        "start": 988.96,
+        "end": 989.96,
+        "text": " a number"
+    },
+    {
+        "start": 989.96,
+        "end": 990.96,
+        "text": " and after that"
+    },
+    {
+        "start": 990.96,
+        "end": 991.96,
+        "text": " chat gpt's"
+    },
+    {
+        "start": 991.96,
+        "end": 992.96,
+        "text": " work became"
+    },
+    {
+        "start": 992.96,
+        "end": 993.96,
+        "text": " easy"
+    },
+    {
+        "start": 993.96,
+        "end": 994.96,
+        "text": " that he has"
+    },
+    {
+        "start": 994.96,
+        "end": 995.96,
+        "text": " to see this"
+    },
+    {
+        "start": 995.96,
+        "end": 996.96,
+        "text": " number"
+    },
+    {
+        "start": 996.96,
+        "end": 997.96,
+        "text": " and in between"
+    },
+    {
+        "start": 997.96,
+        "end": 998.96,
+        "text": " he can predict"
+    },
+    {
+        "start": 998.96,
+        "end": 999.96,
+        "text": " next number"
+    },
+    {
+        "start": 999.96,
+        "end": 1000.96,
+        "text": " like he did"
+    },
+    {
+        "start": 1000.96,
+        "end": 1001.96,
+        "text": " 230 here"
+    },
+    {
+        "start": 1001.96,
+        "end": 1002.96,
+        "text": " again I gave"
+    },
+    {
+        "start": 1002.96,
+        "end": 1003.96,
+        "text": " it in input"
+    },
+    {
+        "start": 1003.96,
+        "end": 1004.96,
+        "text": " and he predicted"
+    },
+    {
+        "start": 1004.96,
+        "end": 1005.96,
+        "text": " next number"
+    },
+    {
+        "start": 1005.96,
+        "end": 1006.96,
+        "text": " again in input"
+    },
+    {
+        "start": 1006.96,
+        "end": 1007.96,
+        "text": " predicted next"
+    },
+    {
+        "start": 1007.96,
+        "end": 1008.96,
+        "text": " number"
+    },
+    {
+        "start": 1008.96,
+        "end": 1009.96,
+        "text": " and after that"
+    },
+    {
+        "start": 1009.96,
+        "end": 1010.96,
+        "text": " I got final"
+    },
+    {
+        "start": 1010.96,
+        "end": 1011.96,
+        "text": " result"
+    },
+    {
+        "start": 1011.96,
+        "end": 1012.96,
+        "text": " so he has"
+    },
+    {
+        "start": 1012.96,
+        "end": 1013.96,
+        "text": " stored meaning"
+    },
+    {
+        "start": 1013.96,
+        "end": 1014.96,
+        "text": " of 230"
+    },
+    {
+        "start": 1014.96,
+        "end": 1015.96,
+        "text": " that 230"
+    },
+    {
+        "start": 1015.96,
+        "end": 1016.96,
+        "text": " means"
+    },
+    {
+        "start": 1016.96,
+        "end": 1017.96,
+        "text": " i is"
+    },
+    {
+        "start": 1017.96,
+        "end": 1018.96,
+        "text": " 78 means"
+    },
+    {
+        "start": 1018.96,
+        "end": 1019.96,
+        "text": " m is"
+    },
+    {
+        "start": 1019.96,
+        "end": 1020.96,
+        "text": " and 12"
+    },
+    {
+        "start": 1020.96,
+        "end": 1021.96,
+        "text": " meaning"
+    },
+    {
+        "start": 1021.96,
+        "end": 1022.96,
+        "text": " is fine"
+    },
+    {
+        "start": 1022.96,
+        "end": 1023.96,
+        "text": " like this"
+    },
+    {
+        "start": 1023.96,
+        "end": 1024.96,
+        "text": " he has"
+    },
+    {
+        "start": 1024.96,
+        "end": 1025.96,
+        "text": " generated"
+    },
+    {
+        "start": 1025.96,
+        "end": 1026.96,
+        "text": " result"
+    },
+    {
+        "start": 1026.96,
+        "end": 1027.96,
+        "text": " my friend"
+    },
+    {
+        "start": 1027.96,
+        "end": 1028.96,
+        "text": " this means"
+    },
+    {
+        "start": 1028.96,
+        "end": 1029.96,
+        "text": " generative"
+    },
+    {
+        "start": 1029.96,
+        "end": 1030.96,
+        "text": " AI"
+    },
+    {
+        "start": 1030.96,
+        "end": 1031.96,
+        "text": " what is"
+    },
+    {
+        "start": 1031.96,
+        "end": 1032.96,
+        "text": " generative"
+    },
+    {
+        "start": 1032.96,
+        "end": 1033.96,
+        "text": " AI"
+    },
+    {
+        "start": 1033.96,
+        "end": 1034.96,
+        "text": " that can"
+    },
+    {
+        "start": 1034.96,
+        "end": 1035.96,
+        "text": " generate"
+    },
+    {
+        "start": 1035.96,
+        "end": 1036.96,
+        "text": " answer by"
+    },
+    {
+        "start": 1036.96,
+        "end": 1037.96,
+        "text": " itself"
+    },
+    {
+        "start": 1037.96,
+        "end": 1038.96,
+        "text": " this is not"
+    },
+    {
+        "start": 1038.96,
+        "end": 1039.96,
+        "text": " like that"
+    },
+    {
+        "start": 1039.96,
+        "end": 1040.96,
+        "text": " where I have"
+    },
+    {
+        "start": 1040.96,
+        "end": 1041.96,
+        "text": " given a question"
+    },
+    {
+        "start": 1041.96,
+        "end": 1042.96,
+        "text": " and corresponding"
+    },
+    {
+        "start": 1042.96,
+        "end": 1043.96,
+        "text": " answer will be"
+    },
+    {
+        "start": 1043.96,
+        "end": 1044.96,
+        "text": " same"
+    },
+    {
+        "start": 1044.96,
+        "end": 1045.96,
+        "text": " if you have"
+    },
+    {
+        "start": 1045.96,
+        "end": 1046.96,
+        "text": " given any"
+    },
+    {
+        "start": 1046.96,
+        "end": 1047.96,
+        "text": " question to him"
+    },
+    {
+        "start": 1047.96,
+        "end": 1048.96,
+        "text": " so if he has"
+    },
+    {
+        "start": 1048.96,
+        "end": 1049.96,
+        "text": " not seen"
+    },
+    {
+        "start": 1049.96,
+        "end": 1050.96,
+        "text": " the question"
+    },
+    {
+        "start": 1050.96,
+        "end": 1051.96,
+        "text": " then still"
+    },
+    {
+        "start": 1051.96,
+        "end": 1052.96,
+        "text": " he can"
+    },
+    {
+        "start": 1052.96,
+        "end": 1053.96,
+        "text": " generate"
+    },
+    {
+        "start": 1053.96,
+        "end": 1054.96,
+        "text": " answer"
+    },
+    {
+        "start": 1054.96,
+        "end": 1055.96,
+        "text": " how he is"
+    },
+    {
+        "start": 1055.96,
+        "end": 1056.96,
+        "text": " predicting"
+    },
+    {
+        "start": 1056.96,
+        "end": 1057.96,
+        "text": " next number"
+    },
+    {
+        "start": 1057.96,
+        "end": 1058.96,
+        "text": " and next"
+    },
+    {
+        "start": 1058.96,
+        "end": 1059.96,
+        "text": " word"
+    },
+    {
+        "start": 1059.96,
+        "end": 1060.96,
+        "text": " so generative"
+    },
+    {
+        "start": 1060.96,
+        "end": 1061.96,
+        "text": " AI means"
+    },
+    {
+        "start": 1061.96,
+        "end": 1062.96,
+        "text": " that he can"
+    },
+    {
+        "start": 1062.96,
+        "end": 1063.96,
+        "text": " generate"
+    },
+    {
+        "start": 1063.96,
+        "end": 1064.96,
+        "text": " new data"
+    },
+    {
+        "start": 1064.96,
+        "end": 1065.96,
+        "text": " and new"
+    },
+    {
+        "start": 1065.96,
+        "end": 1066.96,
+        "text": " meaning"
+    },
+    {
+        "start": 1066.96,
+        "end": 1067.96,
+        "text": " for you"
+    },
+    {
+        "start": 1067.96,
+        "end": 1068.96,
+        "text": " this is"
+    },
+    {
+        "start": 1068.96,
+        "end": 1069.96,
+        "text": " generative"
+    },
+    {
+        "start": 1069.96,
+        "end": 1070.96,
+        "text": " AI"
+    },
+    {
+        "start": 1070.96,
+        "end": 1071.96,
+        "text": " this is"
+    },
+    {
+        "start": 1071.96,
+        "end": 1072.96,
+        "text": " not"
+    },
+    {
+        "start": 1072.96,
+        "end": 1073.96,
+        "text": " like"
+    },
+    {
+        "start": 1073.96,
+        "end": 1074.96,
+        "text": " earlier"
+    },
+    {
+        "start": 1074.96,
+        "end": 1075.96,
+        "text": " model"
+    },
+    {
+        "start": 1075.96,
+        "end": 1076.96,
+        "text": " where"
+    },
+    {
+        "start": 1076.96,
+        "end": 1077.96,
+        "text": " answer"
+    },
+    {
+        "start": 1077.96,
+        "end": 1078.96,
+        "text": " is fixed"
+    },
+    {
+        "start": 1078.96,
+        "end": 1079.96,
+        "text": " no"
+    },
+    {
+        "start": 1079.96,
+        "end": 1080.96,
+        "text": " this is"
+    },
+    {
+        "start": 1080.96,
+        "end": 1081.96,
+        "text": " new answer"
+    },
+    {
+        "start": 1081.96,
+        "end": 1082.96,
+        "text": " for you"
+    },
+    {
+        "start": 1082.96,
+        "end": 1083.96,
+        "text": " even if"
+    },
+    {
+        "start": 1083.96,
+        "end": 1084.96,
+        "text": " he has"
+    },
+    {
+        "start": 1084.96,
+        "end": 1085.96,
+        "text": " not"
+    },
+    {
+        "start": 1085.96,
+        "end": 1086.96,
+        "text": " seen"
+    },
+    {
+        "start": 1086.96,
+        "end": 1087.96,
+        "text": " your"
+    },
+    {
+        "start": 1087.96,
+        "end": 1088.96,
+        "text": " code"
+    },
+    {
+        "start": 1088.96,
+        "end": 1089.96,
+        "text": " but"
+    },
+    {
+        "start": 1089.96,
+        "end": 1090.96,
+        "text": " he can"
+    },
+    {
+        "start": 1090.96,
+        "end": 1091.96,
+        "text": " predict"
+    },
+    {
+        "start": 1091.96,
+        "end": 1092.96,
+        "text": " your"
+    },
+    {
+        "start": 1092.96,
+        "end": 1093.96,
+        "text": " answer"
+    },
+    {
+        "start": 1093.96,
+        "end": 1094.96,
+        "text": " and"
+    },
+    {
+        "start": 1094.96,
+        "end": 1095.96,
+        "text": " can"
+    },
+    {
+        "start": 1095.96,
+        "end": 1096.96,
+        "text": " correct"
+    },
+    {
+        "start": 1096.96,
+        "end": 1097.96,
+        "text": " it"
+    },
+    {
+        "start": 1097.96,
+        "end": 1098.96,
+        "text": " this is"
+    },
+    {
+        "start": 1098.96,
+        "end": 1099.96,
+        "text": " how"
+    },
+    {
+        "start": 1099.96,
+        "end": 1100.96,
+        "text": " all"
+    },
+    {
+        "start": 1100.96,
+        "end": 1101.96,
+        "text": " models"
+    },
+    {
+        "start": 1101.96,
+        "end": 1102.96,
+        "text": " work"
+    },
+    {
+        "start": 1102.96,
+        "end": 1103.96,
+        "text": " LLM means"
+    },
+    {
+        "start": 1103.96,
+        "end": 1104.96,
+        "text": " large language"
+    },
+    {
+        "start": 1104.96,
+        "end": 1105.96,
+        "text": " model"
+    },
+    {
+        "start": 1105.96,
+        "end": 1106.96,
+        "text": " and"
+    },
+    {
+        "start": 1106.96,
+        "end": 1107.96,
+        "text": " chat"
+    },
+    {
+        "start": 1107.96,
+        "end": 1108.96,
+        "text": " GPT"
+    },
+    {
+        "start": 1108.96,
+        "end": 1109.96,
+        "text": " means"
+    },
+    {
+        "start": 1109.96,
+        "end": 1110.96,
+        "text": " generative"
+    },
+    {
+        "start": 1110.96,
+        "end": 1111.96,
+        "text": " AI"
+    },
+    {
+        "start": 1111.96,
+        "end": 1112.96,
+        "text": " so"
+    },
+    {
+        "start": 1112.96,
+        "end": 1113.96,
+        "text": " GPT"
+    },
+    {
+        "start": 1113.96,
+        "end": 1114.96,
+        "text": " means"
+    },
+    {
+        "start": 1114.96,
+        "end": 1115.96,
+        "text": " generative"
+    },
+    {
+        "start": 1115.96,
+        "end": 1116.96,
+        "text": " generative"
+    },
+    {
+        "start": 1116.96,
+        "end": 1117.96,
+        "text": " means"
+    },
+    {
+        "start": 1117.96,
+        "end": 1118.96,
+        "text": " which"
+    },
+    {
+        "start": 1118.96,
+        "end": 1119.96,
+        "text": " can"
+    },
+    {
+        "start": 1119.96,
+        "end": 1120.96,
+        "text": " generate"
+    },
+    {
+        "start": 1120.96,
+        "end": 1121.96,
+        "text": " answer"
+    },
+    {
+        "start": 1121.96,
+        "end": 1122.96,
+        "text": " P means"
+    },
+    {
+        "start": 1122.96,
+        "end": 1123.96,
+        "text": " pre-trained"
+    },
+    {
+        "start": 1123.96,
+        "end": 1124.96,
+        "text": " that I"
+    },
+    {
+        "start": 1124.96,
+        "end": 1125.96,
+        "text": " have"
+    },
+    {
+        "start": 1125.96,
+        "end": 1126.96,
+        "text": " trained"
+    },
+    {
+        "start": 1126.96,
+        "end": 1127.96,
+        "text": " this data"
+    },
+    {
+        "start": 1127.96,
+        "end": 1128.96,
+        "text": " on"
+    },
+    {
+        "start": 1128.96,
+        "end": 1129.96,
+        "text": " some"
+    },
+    {
+        "start": 1129.96,
+        "end": 1130.96,
+        "text": " data"
+    },
+    {
+        "start": 1130.96,
+        "end": 1131.96,
+        "text": " like"
+    },
+    {
+        "start": 1131.96,
+        "end": 1132.96,
+        "text": " human"
+    },
+    {
+        "start": 1132.96,
+        "end": 1133.96,
+        "text": " we"
+    },
+    {
+        "start": 1133.96,
+        "end": 1134.96,
+        "text": " human"
+    },
+    {
+        "start": 1134.96,
+        "end": 1135.96,
+        "text": " if I have not"
+    },
+    {
+        "start": 1135.96,
+        "end": 1136.96,
+        "text": " studied stock"
+    },
+    {
+        "start": 1136.96,
+        "end": 1137.96,
+        "text": " market then"
+    },
+    {
+        "start": 1137.96,
+        "end": 1138.96,
+        "text": " I can't"
+    },
+    {
+        "start": 1138.96,
+        "end": 1139.96,
+        "text": " answer it"
+    },
+    {
+        "start": 1139.96,
+        "end": 1140.96,
+        "text": " but if"
+    },
+    {
+        "start": 1140.96,
+        "end": 1141.96,
+        "text": " I have"
+    },
+    {
+        "start": 1141.96,
+        "end": 1142.96,
+        "text": " asked"
+    },
+    {
+        "start": 1142.96,
+        "end": 1143.96,
+        "text": " a question"
+    },
+    {
+        "start": 1143.96,
+        "end": 1144.96,
+        "text": " then I"
+    },
+    {
+        "start": 1144.96,
+        "end": 1145.96,
+        "text": " can answer"
+    },
+    {
+        "start": 1145.96,
+        "end": 1146.96,
+        "text": " it"
+    },
+    {
+        "start": 1146.96,
+        "end": 1147.96,
+        "text": " so"
+    },
+    {
+        "start": 1147.96,
+        "end": 1148.96,
+        "text": " same"
+    },
+    {
+        "start": 1148.96,
+        "end": 1149.96,
+        "text": " model"
+    },
+    {
+        "start": 1149.96,
+        "end": 1150.96,
+        "text": " also"
+    },
+    {
+        "start": 1150.96,
+        "end": 1151.96,
+        "text": " works"
+    },
+    {
+        "start": 1151.96,
+        "end": 1152.96,
+        "text": " that I"
+    },
+    {
+        "start": 1152.96,
+        "end": 1153.96,
+        "text": " have to"
+    },
+    {
+        "start": 1153.96,
+        "end": 1154.96,
+        "text": " train it"
+    },
+    {
+        "start": 1154.96,
+        "end": 1155.96,
+        "text": " on some"
+    },
+    {
+        "start": 1155.96,
+        "end": 1156.96,
+        "text": " data"
+    },
+    {
+        "start": 1156.96,
+        "end": 1157.96,
+        "text": " and"
+    },
+    {
+        "start": 1157.96,
+        "end": 1158.96,
+        "text": " I"
+    },
+    {
+        "start": 1158.96,
+        "end": 1159.96,
+        "text": " can"
+    },
+    {
+        "start": 1159.96,
+        "end": 1160.96,
+        "text": " answer"
+    },
+    {
+        "start": 1160.96,
+        "end": 1161.96,
+        "text": " it"
+    },
+    {
+        "start": 1161.96,
+        "end": 1162.96,
+        "text": " and"
+    },
+    {
+        "start": 1162.96,
+        "end": 1163.96,
+        "text": " next"
+    },
+    {
+        "start": 1163.96,
+        "end": 1164.96,
+        "text": " is"
+    },
+    {
+        "start": 1164.96,
+        "end": 1165.96,
+        "text": " transformer"
+    },
+    {
+        "start": 1165.96,
+        "end": 1166.96,
+        "text": " how to"
+    },
+    {
+        "start": 1166.96,
+        "end": 1167.96,
+        "text": " transform"
+    },
+    {
+        "start": 1167.96,
+        "end": 1168.96,
+        "text": " answer"
+    },
+    {
+        "start": 1168.96,
+        "end": 1169.96,
+        "text": " you gave"
+    },
+    {
+        "start": 1169.96,
+        "end": 1170.96,
+        "text": " text"
+    },
+    {
+        "start": 1170.96,
+        "end": 1171.96,
+        "text": " model"
+    },
+    {
+        "start": 1171.96,
+        "end": 1172.96,
+        "text": " GPT"
+    },
+    {
+        "start": 1172.96,
+        "end": 1173.96,
+        "text": " model"
+    },
+    {
+        "start": 1173.96,
+        "end": 1174.96,
+        "text": " is this"
+    },
+    {
+        "start": 1174.96,
+        "end": 1175.96,
+        "text": " so"
+    },
+    {
+        "start": 1175.96,
+        "end": 1176.96,
+        "text": " if"
+    },
+    {
+        "start": 1176.96,
+        "end": 1177.96,
+        "text": " someone"
+    },
+    {
+        "start": 1177.96,
+        "end": 1178.96,
+        "text": " asked you"
+    },
+    {
+        "start": 1178.96,
+        "end": 1179.96,
+        "text": " question"
+    },
+    {
+        "start": 1179.96,
+        "end": 1180.96,
+        "text": " like"
+    },
+    {
+        "start": 1180.96,
+        "end": 1181.96,
+        "text": " you see"
+    },
+    {
+        "start": 1181.96,
+        "end": 1182.96,
+        "text": " real"
+    },
+    {
+        "start": 1182.96,
+        "end": 1183.96,
+        "text": " that chat"
+    },
+    {
+        "start": 1183.96,
+        "end": 1184.96,
+        "text": " GPT"
+    },
+    {
+        "start": 1184.96,
+        "end": 1185.96,
+        "text": " model"
+    },
+    {
+        "start": 1185.96,
+        "end": 1186.96,
+        "text": " can't"
+    },
+    {
+        "start": 1186.96,
+        "end": 1187.96,
+        "text": " answer"
+    },
+    {
+        "start": 1187.96,
+        "end": 1188.96,
+        "text": " it"
+    },
+    {
+        "start": 1188.96,
+        "end": 1189.96,
+        "text": " can"
+    },
+    {
+        "start": 1189.96,
+        "end": 1190.96,
+        "text": " answer"
+    },
+    {
+        "start": 1190.96,
+        "end": 1191.96,
+        "text": " it"
+    },
+    {
+        "start": 1191.96,
+        "end": 1192.96,
+        "text": " and"
+    },
+    {
+        "start": 1192.96,
+        "end": 1193.96,
+        "text": " today"
+    },
+    {
+        "start": 1193.96,
+        "end": 1194.96,
+        "text": " we"
+    },
+    {
+        "start": 1194.96,
+        "end": 1195.96,
+        "text": " saw"
+    },
+    {
+        "start": 1195.96,
+        "end": 1196.96,
+        "text": " how"
+    },
+    {
+        "start": 1196.96,
+        "end": 1197.96,
+        "text": " to"
+    },
+    {
+        "start": 1197.96,
+        "end": 1198.96,
+        "text": " answer"
+    },
+    {
+        "start": 1198.96,
+        "end": 1199.96,
+        "text": " it"
+    },
+    {
+        "start": 1199.96,
+        "end": 1200.96,
+        "text": " how"
+    },
+    {
+        "start": 1200.96,
+        "end": 1201.96,
+        "text": " are you"
+    },
+    {
+        "start": 1201.96,
+        "end": 1202.96,
+        "text": " same"
+    },
+    {
+        "start": 1202.96,
+        "end": 1203.96,
+        "text": " question"
+    },
+    {
+        "start": 1203.96,
+        "end": 1204.96,
+        "text": " now it"
+    },
+    {
+        "start": 1204.96,
+        "end": 1205.96,
+        "text": " gives different"
+    },
+    {
+        "start": 1205.96,
+        "end": 1206.96,
+        "text": " answer"
+    },
+    {
+        "start": 1206.96,
+        "end": 1207.96,
+        "text": " every time"
+    },
+    {
+        "start": 1207.96,
+        "end": 1208.96,
+        "text": " hey again"
+    },
+    {
+        "start": 1208.96,
+        "end": 1209.96,
+        "text": " I am still"
+    },
+    {
+        "start": 1209.96,
+        "end": 1210.96,
+        "text": " doing great"
+    },
+    {
+        "start": 1210.96,
+        "end": 1211.96,
+        "text": " how about you"
+    },
+    {
+        "start": 1211.96,
+        "end": 1212.96,
+        "text": " everything"
+    },
+    {
+        "start": 1212.96,
+        "end": 1213.96,
+        "text": " going well"
+    },
+    {
+        "start": 1213.96,
+        "end": 1214.96,
+        "text": " on your end"
+    },
+    {
+        "start": 1214.96,
+        "end": 1215.96,
+        "text": " same question"
+    },
+    {
+        "start": 1215.96,
+        "end": 1216.96,
+        "text": " but"
+    },
+    {
+        "start": 1216.96,
+        "end": 1217.96,
+        "text": " it can"
+    },
+    {
+        "start": 1217.96,
+        "end": 1218.96,
+        "text": " give two"
+    },
+    {
+        "start": 1218.96,
+        "end": 1219.96,
+        "text": " different"
+    },
+    {
+        "start": 1219.96,
+        "end": 1220.96,
+        "text": " answer"
+    },
+    {
+        "start": 1220.96,
+        "end": 1221.96,
+        "text": " how is this"
+    },
+    {
+        "start": 1221.96,
+        "end": 1222.96,
+        "text": " happening"
+    },
+    {
+        "start": 1222.96,
+        "end": 1223.96,
+        "text": " how is this"
+    },
+    {
+        "start": 1223.96,
+        "end": 1224.96,
+        "text": " happening"
+    },
+    {
+        "start": 1224.96,
+        "end": 1225.96,
+        "text": " two different"
+    },
+    {
+        "start": 1225.96,
+        "end": 1226.96,
+        "text": " answer"
+    },
+    {
+        "start": 1226.96,
+        "end": 1227.96,
+        "text": " same"
+    },
+    {
+        "start": 1227.96,
+        "end": 1228.96,
+        "text": " question"
+    },
+    {
+        "start": 1228.96,
+        "end": 1229.96,
+        "text": " what is"
+    },
+    {
+        "start": 1229.96,
+        "end": 1230.96,
+        "text": " next"
+    },
+    {
+        "start": 1230.96,
+        "end": 1231.96,
+        "text": " what is"
+    },
+    {
+        "start": 1231.96,
+        "end": 1232.96,
+        "text": " next"
+    },
+    {
+        "start": 1232.96,
+        "end": 1233.96,
+        "text": " now"
+    },
+    {
+        "start": 1233.96,
+        "end": 1234.96,
+        "text": " many"
+    },
+    {
+        "start": 1234.96,
+        "end": 1235.96,
+        "text": " of you"
+    },
+    {
+        "start": 1235.96,
+        "end": 1236.96,
+        "text": " will say"
+    },
+    {
+        "start": 1236.96,
+        "end": 1237.96,
+        "text": " next"
+    },
+    {
+        "start": 1237.96,
+        "end": 1238.96,
+        "text": " number"
+    },
+    {
+        "start": 1238.96,
+        "end": 1239.96,
+        "text": " can be"
+    },
+    {
+        "start": 1239.96,
+        "end": 1240.96,
+        "text": " 8"
+    },
+    {
+        "start": 1240.96,
+        "end": 1241.96,
+        "text": " and"
+    },
+    {
+        "start": 1241.96,
+        "end": 1242.96,
+        "text": " some"
+    },
+    {
+        "start": 1242.96,
+        "end": 1243.96,
+        "text": " will say"
+    },
+    {
+        "start": 1243.96,
+        "end": 1244.96,
+        "text": " next"
+    },
+    {
+        "start": 1244.96,
+        "end": 1245.96,
+        "text": " number"
+    },
+    {
+        "start": 1245.96,
+        "end": 1246.96,
+        "text": " can be"
+    },
+    {
+        "start": 1246.96,
+        "end": 1247.96,
+        "text": " 7"
+    },
+    {
+        "start": 1247.96,
+        "end": 1248.96,
+        "text": " next"
+    },
+    {
+        "start": 1248.96,
+        "end": 1249.96,
+        "text": " number"
+    },
+    {
+        "start": 1249.96,
+        "end": 1250.96,
+        "text": " can be"
+    },
+    {
+        "start": 1250.96,
+        "end": 1251.96,
+        "text": " any"
+    },
+    {
+        "start": 1251.96,
+        "end": 1252.96,
+        "text": " number"
+    },
+    {
+        "start": 1252.96,
+        "end": 1253.96,
+        "text": " 1 to"
+    },
+    {
+        "start": 1253.96,
+        "end": 1254.96,
+        "text": " 4"
+    },
+    {
+        "start": 1254.96,
+        "end": 1255.96,
+        "text": " 8"
+    },
+    {
+        "start": 1255.96,
+        "end": 1256.96,
+        "text": " 7"
+    },
+    {
+        "start": 1256.96,
+        "end": 1257.96,
+        "text": " 8"
+    },
+    {
+        "start": 1257.96,
+        "end": 1258.96,
+        "text": " 7"
+    },
+    {
+        "start": 1258.96,
+        "end": 1259.96,
+        "text": " 8"
+    },
+    {
+        "start": 1259.96,
+        "end": 1260.96,
+        "text": " 7"
+    },
+    {
+        "start": 1260.96,
+        "end": 1261.96,
+        "text": " 7"
+    },
+    {
+        "start": 1261.96,
+        "end": 1262.96,
+        "text": " so you"
+    },
+    {
+        "start": 1262.96,
+        "end": 1263.96,
+        "text": " are seeing"
+    },
+    {
+        "start": 1263.96,
+        "end": 1264.96,
+        "text": " how different"
+    },
+    {
+        "start": 1264.96,
+        "end": 1265.96,
+        "text": " answer"
+    },
+    {
+        "start": 1265.96,
+        "end": 1266.96,
+        "text": " are being"
+    },
+    {
+        "start": 1266.96,
+        "end": 1267.96,
+        "text": " generated"
+    },
+    {
+        "start": 1267.96,
+        "end": 1268.96,
+        "text": " it can"
+    },
+    {
+        "start": 1268.96,
+        "end": 1269.96,
+        "text": " read these"
+    },
+    {
+        "start": 1269.96,
+        "end": 1270.96,
+        "text": " patterns"
+    },
+    {
+        "start": 1270.96,
+        "end": 1271.96,
+        "text": " and in"
+    },
+    {
+        "start": 1271.96,
+        "end": 1272.96,
+        "text": " its own way"
+    },
+    {
+        "start": 1272.96,
+        "end": 1273.96,
+        "text": " it is not"
+    },
+    {
+        "start": 1273.96,
+        "end": 1274.96,
+        "text": " necessary to"
+    },
+    {
+        "start": 1274.96,
+        "end": 1275.96,
+        "text": " do it"
+    },
+    {
+        "start": 1275.96,
+        "end": 1276.96,
+        "text": " it can"
+    },
+    {
+        "start": 1276.96,
+        "end": 1277.96,
+        "text": " read different"
+    },
+    {
+        "start": 1277.96,
+        "end": 1278.96,
+        "text": " patterns"
+    },
+    {
+        "start": 1278.96,
+        "end": 1279.96,
+        "text": " behind the"
+    },
+    {
+        "start": 1279.96,
+        "end": 1280.96,
+        "text": " scene"
+    },
+    {
+        "start": 1280.96,
+        "end": 1281.96,
+        "text": " it can"
+    },
+    {
+        "start": 1281.96,
+        "end": 1282.96,
+        "text": " read different"
+    },
+    {
+        "start": 1282.96,
+        "end": 1283.96,
+        "text": " patterns"
+    },
+    {
+        "start": 1283.96,
+        "end": 1284.96,
+        "text": " it can"
+    },
+    {
+        "start": 1284.96,
+        "end": 1285.96,
+        "text": " read different"
+    },
+    {
+        "start": 1285.96,
+        "end": 1286.96,
+        "text": " patterns"
+    },
+    {
+        "start": 1286.96,
+        "end": 1287.96,
+        "text": " IN know"
+    },
+    {
+        "start": 1287.96,
+        "end": 1288.96,
+        "text": " everything"
+    },
+    {
+        "start": 1290.96,
+        "end": 1291.96,
+        "text": " so whatever"
+    },
+    {
+        "start": 1291.96,
+        "end": 1292.96,
+        "text": " number it generates"
+    },
+    {
+        "start": 1292.96,
+        "end": 1293.96,
+        "text": " it can"
+    },
+    {
+        "start": 1293.96,
+        "end": 1294.96,
+        "text": " also verify"
+    },
+    {
+        "start": 1294.96,
+        "end": 1295.96,
+        "text": " that it"
+    },
+    {
+        "start": 1295.96,
+        "end": 1296.96,
+        "text": " is finding"
+    },
+    {
+        "start": 1296.96,
+        "end": 1297.96,
+        "text": " it"
+    },
+    {
+        "start": 1297.96,
+        "end": 1299.96,
+        "text": " carefully"
+    },
+    {
+        "start": 1299.96,
+        "end": 1300.96,
+        "text": " you will"
+    },
+    {
+        "start": 1300.96,
+        "end": 1301.96,
+        "text": " find"
+    },
+    {
+        "start": 1301.96,
+        "end": 1302.96,
+        "text": " and"
+    },
+    {
+        "start": 1302.96,
+        "end": 1303.96,
+        "text": " Another"
+    },
+    {
+        "start": 1303.96,
+        "end": 1304.96,
+        "text": " time"
+    },
+    {
+        "start": 1304.96,
+        "end": 1305.96,
+        "text": " you"
+    },
+    {
+        "start": 1305.96,
+        "end": 1306.96,
+        "text": " can"
+    },
+    {
+        "start": 1306.96,
+        "end": 1307.8,
+        "text": " or"
+    },
+    {
+        "start": 1307.96,
+        "end": 1308.96,
+        "text": " you can"
+    },
+    {
+        "start": 1309.96,
+        "end": 1310.96,
+        "text": " again"
+    },
+    {
+        "start": 1310.96,
+        "end": 1311.96,
+        "text": " this"
+    },
+    {
+        "start": 1311.96,
+        "end": 1312.96,
+        "text": " is"
+    },
+    {
+        "start": 1312.96,
+        "end": 1313.96,
+        "text": " my"
+    },
+    {
+        "start": 1313.96,
+        "end": 1314.96,
+        "text": " video"
+    },
+    {
+        "start": 1314.96,
+        "end": 1315.96,
+        "text": " now"
+    },
+    {
+        "start": 1315.96,
+        "end": 1318.44,
+        "text": " If there is a sentence, then it will create a token"
+    },
+    {
+        "start": 1318.44,
+        "end": 1319.52,
+        "text": " Why do we need to create a token?"
+    },
+    {
+        "start": 1319.52,
+        "end": 1321.96,
+        "text": " Because our system understands numbers"
+    },
+    {
+        "start": 1321.96,
+        "end": 1323.72,
+        "text": " And can easily predict numbers"
+    },
+    {
+        "start": 1323.72,
+        "end": 1325.3600000000001,
+        "text": " It doesn't understand your sentence"
+    },
+    {
+        "start": 1325.3600000000001,
+        "end": 1326.32,
+        "text": " So what we did is"
+    },
+    {
+        "start": 1326.32,
+        "end": 1328.92,
+        "text": " We generated a number for each word's crossword"
+    },
+    {
+        "start": 1328.92,
+        "end": 1330.76,
+        "text": " Now that model is dependent"
+    },
+    {
+        "start": 1330.76,
+        "end": 1333.44,
+        "text": " Because is it generating a number for each word's crossword"
+    },
+    {
+        "start": 1333.44,
+        "end": 1336.16,
+        "text": " Or is it generating a number for each character's crossword"
+    },
+    {
+        "start": 1336.16,
+        "end": 1338.24,
+        "text": " So if it sees a new question"
+    },
+    {
+        "start": 1338.24,
+        "end": 1340.16,
+        "text": " It can also give its answer"
+    },
+    {
+        "start": 1340.16,
+        "end": 1341.48,
+        "text": " So how is it able to give?"
+    },
+    {
+        "start": 1341.48,
+        "end": 1343.48,
+        "text": " Today we have proved it"
+    },
+    {
+        "start": 1343.48,
+        "end": 1345.76,
+        "text": " So if you enjoyed today's lecture"
+    },
+    {
+        "start": 1345.76,
+        "end": 1347.76,
+        "text": " Then write it down, if you enjoyed it"
+    },
+    {
+        "start": 1347.76,
+        "end": 1351.24,
+        "text": " Then share it with your group, LinkedIn, Twitter"
+    },
+    {
+        "start": 1351.24,
+        "end": 1352.24,
+        "text": " That this is the best video"
+    },
+    {
+        "start": 1352.24,
+        "end": 1353.24,
+        "text": " I am telling you"
+    },
+    {
+        "start": 1353.24,
+        "end": 1356.04,
+        "text": " That you won't get such content in paid course"
+    },
+    {
+        "start": 1356.04,
+        "end": 1358.44,
+        "text": " If you have studied before in a paid course"
+    },
+    {
+        "start": 1358.44,
+        "end": 1359.24,
+        "text": " Then tell me"
+    },
+    {
+        "start": 1359.24,
+        "end": 1361.24,
+        "text": " Did anyone tell you in an easier way?"
+    },
+    {
+        "start": 1361.24,
+        "end": 1362.44,
+        "text": " How is it working?"
+    },
+    {
+        "start": 1362.44,
+        "end": 1364.44,
+        "text": " I will meet you in the next video"
+    },
+    {
+        "start": 1364.44,
+        "end": 1366.44,
+        "text": " Till then, Jai Hind, Jai Bharat"
+    }
+]

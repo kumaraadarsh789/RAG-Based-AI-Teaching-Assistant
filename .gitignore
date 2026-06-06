@@ -1,0 +1,9 @@
+Videos/
+audios/
+__pycache__/
+.vscode/
+
+*.mp3
+*.mp4
+*.wav
+*.joblib
